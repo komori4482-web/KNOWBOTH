@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 Path('data/processed').mkdir(parents=True, exist_ok=True)
 
 import sqlite3

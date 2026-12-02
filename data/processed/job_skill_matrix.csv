@@ -1,0 +1,134 @@
+﻿knowboth_job_id,knowboth_job_name,skill_name,demand_count,total_postings,demand_ratio,skill_id
+JOB-01,ML 엔지니어,Python,145,194,0.7474,SKILL-057
+JOB-01,ML 엔지니어,MLOps,88,194,0.4536,SKILL-043
+JOB-01,ML 엔지니어,PyTorch,87,194,0.4485,SKILL-056
+JOB-01,ML 엔지니어,SQL,87,194,0.4485,SKILL-061
+JOB-01,ML 엔지니어,System Design,86,194,0.4433,SKILL-068
+JOB-01,ML 엔지니어,Cloud,83,194,0.4278,SKILL-013
+JOB-01,ML 엔지니어,Kubernetes,74,194,0.3814,SKILL-034
+JOB-01,ML 엔지니어,Leadership,69,194,0.3557,SKILL-040
+JOB-01,ML 엔지니어,Distributed Systems,51,194,0.2629,SKILL-021
+JOB-01,ML 엔지니어,Statistics,47,194,0.2423,SKILL-066
+JOB-01,ML 엔지니어,LLM Fine-tuning,42,194,0.2165,SKILL-037
+JOB-01,ML 엔지니어,TensorFlow,41,194,0.2113,SKILL-069
+JOB-01,ML 엔지니어,Linux,39,194,0.201,SKILL-041
+JOB-01,ML 엔지니어,Machine Learning,39,194,0.201,SKILL-045
+JOB-01,ML 엔지니어,Agile,37,194,0.1907,SKILL-003
+JOB-01,ML 엔지니어,MLflow,36,194,0.1856,SKILL-044
+JOB-01,ML 엔지니어,Problem Solving,36,194,0.1856,SKILL-053
+JOB-01,ML 엔지니어,Git,35,194,0.1804,SKILL-031
+JOB-01,ML 엔지니어,Communication,34,194,0.1753,SKILL-014
+JOB-01,ML 엔지니어,Research,32,194,0.1649,SKILL-060
+JOB-01,ML 엔지니어,Monitoring,28,194,0.1443,SKILL-047
+JOB-01,ML 엔지니어,Docker,27,194,0.1392,SKILL-022
+JOB-01,ML 엔지니어,CI/CD,26,194,0.134,SKILL-009
+JOB-01,ML 엔지니어,Enterprise Architecture,26,194,0.134,SKILL-026
+JOB-02,딥러닝 엔지니어,Python,234,325,0.72,SKILL-057
+JOB-02,딥러닝 엔지니어,PyTorch,171,325,0.5262,SKILL-056
+JOB-02,딥러닝 엔지니어,Research,95,325,0.2923,SKILL-060
+JOB-02,딥러닝 엔지니어,CUDA,77,325,0.2369,SKILL-011
+JOB-02,딥러닝 엔지니어,Problem Solving,74,325,0.2277,SKILL-053
+JOB-02,딥러닝 엔지니어,Cloud,71,325,0.2185,SKILL-013
+JOB-02,딥러닝 엔지니어,Agile,65,325,0.2,SKILL-003
+JOB-02,딥러닝 엔지니어,Leadership,65,325,0.2,SKILL-040
+JOB-02,딥러닝 엔지니어,Linux,64,325,0.1969,SKILL-041
+JOB-02,딥러닝 엔지니어,SQL,60,325,0.1846,SKILL-061
+JOB-02,딥러닝 엔지니어,Communication,58,325,0.1785,SKILL-014
+JOB-02,딥러닝 엔지니어,Statistics,56,325,0.1723,SKILL-066
+JOB-02,딥러닝 엔지니어,APIs,54,325,0.1662,SKILL-001
+JOB-02,딥러닝 엔지니어,Fine-tuning,54,325,0.1662,SKILL-028
+JOB-02,딥러닝 엔지니어,Git,54,325,0.1662,SKILL-031
+JOB-02,딥러닝 엔지니어,Computer Vision,51,325,0.1569,SKILL-015
+JOB-02,딥러닝 엔지니어,Neural Networks,49,325,0.1508,SKILL-050
+JOB-02,딥러닝 엔지니어,Vision-Language Models,49,325,0.1508,SKILL-075
+JOB-02,딥러닝 엔지니어,TensorFlow,45,325,0.1385,SKILL-069
+JOB-02,딥러닝 엔지니어,Transformer,44,325,0.1354,SKILL-073
+JOB-02,딥러닝 엔지니어,GPU Computing,42,325,0.1292,SKILL-029
+JOB-02,딥러닝 엔지니어,Hugging Face,42,325,0.1292,SKILL-032
+JOB-02,딥러닝 엔지니어,LLM,40,325,0.1231,SKILL-035
+JOB-02,딥러닝 엔지니어,Simulation,40,325,0.1231,SKILL-064
+JOB-02,딥러닝 엔지니어,BERT,39,325,0.12,SKILL-006
+JOB-02,딥러닝 엔지니어,Deep Learning,38,325,0.1169,SKILL-018
+JOB-02,딥러닝 엔지니어,CNN,37,325,0.1138,SKILL-010
+JOB-02,딥러닝 엔지니어,Image Processing,37,325,0.1138,SKILL-033
+JOB-02,딥러닝 엔지니어,Text Processing,37,325,0.1138,SKILL-071
+JOB-02,딥러닝 엔지니어,C++,36,325,0.1108,SKILL-008
+JOB-02,딥러닝 엔지니어,Control Systems,36,325,0.1108,SKILL-016
+JOB-02,딥러닝 엔지니어,OpenCV,34,325,0.1046,SKILL-051
+JOB-02,딥러닝 엔지니어,Mathematics,32,325,0.0985,SKILL-046
+JOB-02,딥러닝 엔지니어,Publishing,32,325,0.0985,SKILL-055
+JOB-02,딥러닝 엔지니어,ROS,31,325,0.0954,SKILL-059
+JOB-02,딥러닝 엔지니어,Docker,10,325,0.0308,SKILL-022
+JOB-03,데이터 사이언티스트,Python,131,169,0.7751,SKILL-057
+JOB-03,데이터 사이언티스트,SQL,96,169,0.568,SKILL-061
+JOB-03,데이터 사이언티스트,Data Visualization,90,169,0.5325,SKILL-017
+JOB-03,데이터 사이언티스트,Statistics,74,169,0.4379,SKILL-066
+JOB-03,데이터 사이언티스트,Leadership,72,169,0.426,SKILL-040
+JOB-03,데이터 사이언티스트,Communication,59,169,0.3491,SKILL-014
+JOB-03,데이터 사이언티스트,Deep Learning,53,169,0.3136,SKILL-018
+JOB-03,데이터 사이언티스트,Causal Inference,50,169,0.2959,SKILL-012
+JOB-03,데이터 사이언티스트,Machine Learning,50,169,0.2959,SKILL-045
+JOB-03,데이터 사이언티스트,Scikit-learn,49,169,0.2899,SKILL-062
+JOB-03,데이터 사이언티스트,Advanced Statistics,46,169,0.2722,SKILL-002
+JOB-03,데이터 사이언티스트,Cloud,43,169,0.2544,SKILL-013
+JOB-03,데이터 사이언티스트,ML Algorithms,43,169,0.2544,SKILL-042
+JOB-03,데이터 사이언티스트,Agile,35,169,0.2071,SKILL-003
+JOB-03,데이터 사이언티스트,Business Analysis,34,169,0.2012,SKILL-007
+JOB-03,데이터 사이언티스트,Research,34,169,0.2012,SKILL-060
+JOB-03,데이터 사이언티스트,Linux,33,169,0.1953,SKILL-041
+JOB-03,데이터 사이언티스트,Git,32,169,0.1893,SKILL-031
+JOB-03,데이터 사이언티스트,Problem Solving,31,169,0.1834,SKILL-053
+JOB-04,데이터 엔지니어,Cloud,40,84,0.4762,SKILL-013
+JOB-04,데이터 엔지니어,SQL,40,84,0.4762,SKILL-061
+JOB-04,데이터 엔지니어,Feature Stores,38,84,0.4524,SKILL-027
+JOB-04,데이터 엔지니어,Airflow,36,84,0.4286,SKILL-004
+JOB-04,데이터 엔지니어,Python,36,84,0.4286,SKILL-057
+JOB-04,데이터 엔지니어,dbt,36,84,0.4286,SKILL-076
+JOB-04,데이터 엔지니어,Distributed Systems,33,84,0.3929,SKILL-021
+JOB-04,데이터 엔지니어,ETL,33,84,0.3929,SKILL-024
+JOB-04,데이터 엔지니어,Storage,33,84,0.3929,SKILL-067
+JOB-04,데이터 엔지니어,Spark,31,84,0.369,SKILL-065
+JOB-04,데이터 엔지니어,CUDA,26,84,0.3095,SKILL-011
+JOB-04,데이터 엔지니어,Kubernetes,23,84,0.2738,SKILL-034
+JOB-04,데이터 엔지니어,Networking,22,84,0.2619,SKILL-049
+JOB-04,데이터 엔지니어,Git,20,84,0.2381,SKILL-031
+JOB-04,데이터 엔지니어,Communication,19,84,0.2262,SKILL-014
+JOB-04,데이터 엔지니어,Linux,19,84,0.2262,SKILL-041
+JOB-04,데이터 엔지니어,Statistics,18,84,0.2143,SKILL-066
+JOB-04,데이터 엔지니어,Agile,17,84,0.2024,SKILL-003
+JOB-04,데이터 엔지니어,Problem Solving,16,84,0.1905,SKILL-053
+JOB-04,데이터 엔지니어,Leadership,15,84,0.1786,SKILL-040
+JOB-04,데이터 엔지니어,Research,11,84,0.131,SKILL-060
+JOB-05,LLM 엔지니어,Python,301,379,0.7942,SKILL-057
+JOB-05,LLM 엔지니어,Cloud,111,379,0.2929,SKILL-013
+JOB-05,LLM 엔지니어,Fine-tuning,110,379,0.2902,SKILL-028
+JOB-05,LLM 엔지니어,LLM APIs,103,379,0.2718,SKILL-036
+JOB-05,LLM 엔지니어,Prompt Engineering,103,379,0.2718,SKILL-054
+JOB-05,LLM 엔지니어,Vector DB,95,379,0.2507,SKILL-074
+JOB-05,LLM 엔지니어,Linux,93,379,0.2454,SKILL-041
+JOB-05,LLM 엔지니어,LLM,85,379,0.2243,SKILL-035
+JOB-05,LLM 엔지니어,Research,82,379,0.2164,SKILL-060
+JOB-05,LLM 엔지니어,Communication,81,379,0.2137,SKILL-014
+JOB-05,LLM 엔지니어,Git,81,379,0.2137,SKILL-031
+JOB-05,LLM 엔지니어,LangChain,77,379,0.2032,SKILL-039
+JOB-05,LLM 엔지니어,Problem Solving,77,379,0.2032,SKILL-053
+JOB-05,LLM 엔지니어,Statistics,71,379,0.1873,SKILL-066
+JOB-05,LLM 엔지니어,Leadership,67,379,0.1768,SKILL-040
+JOB-05,LLM 엔지니어,SQL,67,379,0.1768,SKILL-061
+JOB-05,LLM 엔지니어,Agile,65,379,0.1715,SKILL-003
+JOB-05,LLM 엔지니어,RAG,63,379,0.1662,SKILL-058
+JOB-05,LLM 엔지니어,Documentation,59,379,0.1557,SKILL-023
+JOB-05,LLM 엔지니어,GenAI APIs,58,379,0.153,SKILL-030
+JOB-05,LLM 엔지니어,Diffusion Models,55,379,0.1451,SKILL-020
+JOB-05,LLM 엔지니어,NLP,55,379,0.1451,SKILL-048
+JOB-05,LLM 엔지니어,Deployment,53,379,0.1398,SKILL-019
+JOB-05,LLM 엔지니어,Testing,53,379,0.1398,SKILL-070
+JOB-05,LLM 엔지니어,LLM Integration,52,379,0.1372,SKILL-038
+JOB-05,LLM 엔지니어,APIs,44,379,0.1161,SKILL-001
+JOB-05,LLM 엔지니어,AutoGen,44,379,0.1161,SKILL-005
+JOB-05,LLM 엔지니어,Docker,44,379,0.1161,SKILL-022
+JOB-05,LLM 엔지니어,Tool Use,44,379,0.1161,SKILL-072
+JOB-05,LLM 엔지니어,Planning Systems,42,379,0.1108,SKILL-052
+JOB-05,LLM 엔지니어,Search Systems,40,379,0.1055,SKILL-063
+JOB-05,LLM 엔지니어,Embeddings,36,379,0.095,SKILL-025
+JOB-05,LLM 엔지니어,PyTorch,36,379,0.095,SKILL-056

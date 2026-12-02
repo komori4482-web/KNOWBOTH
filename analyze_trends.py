@@ -1,13 +1,12 @@
-﻿from pathlib import Path
-Path('data/processed').mkdir(parents=True, exist_ok=True)
-
 import sqlite3
 import pandas as pd
 from pathlib import Path
 
+
 base_dir = Path(__file__).resolve().parent
 db_path = base_dir / "knowboth.db"
 save_dir = base_dir / "data" / "processed"
+save_dir.mkdir(parents=True, exist_ok=True)
 
 # DB 데이터 불러오기
 with sqlite3.connect(db_path) as conn:
