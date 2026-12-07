@@ -1,0 +1,6 @@
+﻿job_id,job_name,interest_score,aptitude_score,work_values_score,hard_skill_score,soft_skill_score,career_score,common_group_count,common_groups,expert_rating_required,recommendation_ready,profile_version,review_status
+JOB-01,머신러닝 엔지니어,,,,3.059714,4.033341,1.0,9,sql_db|data_pipeline_stream|cloud_platform|dl_framework|llm_rag_agent|container_orchestration|ml_data_lib|web_serving|cv_nlp,1,0,job_profiles_v1.2_candidate,pending
+JOB-02,딥러닝 엔지니어,,,,3.031931,3.8474,1.0,9,sql_db|data_pipeline_stream|cloud_platform|dl_framework|llm_rag_agent|container_orchestration|ml_data_lib|web_serving|cv_nlp,1,0,job_profiles_v1.2_candidate,pending
+JOB-03,데이터 사이언티스트,,,,3.115495,3.951407,1.5,9,sql_db|data_pipeline_stream|cloud_platform|dl_framework|llm_rag_agent|container_orchestration|ml_data_lib|web_serving|cv_nlp,1,0,job_profiles_v1.2_candidate,pending
+JOB-04,데이터 엔지니어,,,,2.893312,4.607261,1.0,9,sql_db|data_pipeline_stream|cloud_platform|dl_framework|llm_rag_agent|container_orchestration|ml_data_lib|web_serving|cv_nlp,1,0,job_profiles_v1.2_candidate,pending
+JOB-05,LLM 엔지니어,,,,3.182646,4.414887,1.0,9,sql_db|data_pipeline_stream|cloud_platform|dl_framework|llm_rag_agent|container_orchestration|ml_data_lib|web_serving|cv_nlp,1,0,job_profiles_v1.2_candidate,pending

@@ -1,0 +1,511 @@
+﻿job_id,job_name,skill_id,skill_name,group,demand_count,total_postings,F,M,R,I,Req,mention_sample_count,strength_sample_count,requirement_sample_count,mention_coverage,strength_coverage,importance_method,eligible_for_scoring,review_status
+JOB-01,머신러닝 엔지니어,SKILL-004,Airflow,data_pipeline_stream,55,565,0.097345,0.444444,0.614865,0.322021,3.081081,54,37,37,0.981818,0.672727,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-005,AutoGen,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-006,BERT,cv_nlp,6,565,0.010619,0.388889,0.625,0.270588,3.166667,6,6,6,1.0,1.0,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-010,CNN,cv_nlp,25,565,0.044248,0.44,0.511364,0.263533,2.772727,25,22,22,1.0,0.88,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-013,Cloud,cloud_platform,83,565,0.146903,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-015,Computer Vision,cv_nlp,60,565,0.106195,0.492754,0.757812,0.378992,3.4375,46,32,32,0.766667,0.533333,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-022,Docker,container_orchestration,157,565,0.277876,0.447368,0.551829,0.393961,2.939024,114,82,82,0.726115,0.522293,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-024,ETL,data_pipeline_stream,13,565,0.023009,0.461538,0.575,0.276312,2.9,13,10,10,1.0,0.769231,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-025,Embeddings,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-027,Feature Stores,data_pipeline_stream,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-028,Fine-tuning,llm_rag_agent,28,565,0.049558,0.416667,0.45,0.243112,2.65,28,20,20,1.0,0.714286,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-030,GenAI APIs,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-032,Hugging Face,cv_nlp,24,565,0.042478,0.428571,1.0,0.406953,,7,2,2,0.291667,0.083333,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-033,Image Processing,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-034,Kubernetes,container_orchestration,172,565,0.304425,0.443223,0.596491,0.419804,3.035088,91,57,57,0.52907,0.331395,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-035,LLM,llm_rag_agent,145,565,0.256637,0.719907,0.645,0.4658,3.18,144,100,100,0.993103,0.689655,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-036,LLM APIs,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-037,LLM Fine-tuning,llm_rag_agent,42,565,0.074336,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-038,LLM Integration,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-039,LangChain,llm_rag_agent,35,565,0.061947,0.371429,0.677419,0.308485,3.258065,35,31,31,1.0,0.885714,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-048,NLP,cv_nlp,48,565,0.084956,0.486111,0.638889,0.331367,3.111111,48,36,36,1.0,0.75,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-051,OpenCV,cv_nlp,52,565,0.092035,0.513333,0.658537,0.346245,3.243902,50,41,41,0.961538,0.788462,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-054,Prompt Engineering,llm_rag_agent,13,565,0.023009,0.384615,0.479167,0.232178,2.666667,13,12,12,1.0,0.923077,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-056,PyTorch,dl_framework,408,565,0.722124,0.403279,0.739336,0.663519,3.36019,305,211,211,0.747549,0.517157,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-058,RAG,llm_rag_agent,70,565,0.123894,0.595238,0.558824,0.348642,3.0,70,51,51,1.0,0.728571,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-061,SQL,sql_db,138,565,0.244248,0.453901,0.763889,0.442071,3.416667,47,36,36,0.34058,0.26087,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-062,Scikit-learn,ml_data_lib,46,565,0.081416,0.393939,0.701613,0.32998,3.225806,44,31,31,0.956522,0.673913,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-065,Spark,data_pipeline_stream,33,565,0.058407,0.383838,0.576087,0.278797,3.043478,33,23,23,1.0,0.69697,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-069,TensorFlow,dl_framework,259,565,0.458407,0.376812,0.748311,0.529059,3.385135,207,148,148,0.799228,0.571429,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-071,Text Processing,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-072,Tool Use,llm_rag_agent,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-073,Transformer,cv_nlp,17,565,0.030088,0.333333,0.571429,0.253139,2.857143,17,14,14,1.0,0.823529,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-074,Vector DB,sql_db,14,565,0.024779,0.333333,0.5,0.229056,,2,1,1,0.142857,0.071429,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-075,Vision-Language Models,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-076,dbt,data_pipeline_stream,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-077,Pandas,ml_data_lib,36,565,0.063717,0.37963,0.586957,0.283871,2.913043,36,23,23,1.0,0.638889,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-078,NumPy,ml_data_lib,31,565,0.054867,0.387097,0.602273,0.285535,2.954545,31,22,22,1.0,0.709677,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-079,XGBoost,ml_data_lib,10,565,0.017699,0.4,0.642857,0.281707,3.142857,10,7,7,1.0,0.7,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-080,Kafka,data_pipeline_stream,20,565,0.035398,0.383333,0.529412,0.253189,2.941176,20,17,17,1.0,0.85,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-081,Keras,dl_framework,14,565,0.024779,0.358974,1.0,0.384184,4.0,13,8,8,0.928571,0.571429,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-082,FastAPI,web_serving,67,565,0.118584,0.444444,0.494186,0.296437,2.72093,63,43,43,0.940299,0.641791,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-083,RNN,cv_nlp,7,565,0.012389,0.428571,0.75,0.316909,3.333333,7,6,6,1.0,0.857143,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-084,OpenAI,llm_rag_agent,14,565,0.024779,0.404762,0.78125,0.327717,3.5,14,8,8,1.0,0.571429,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-085,Claude,llm_rag_agent,17,565,0.030088,0.45098,0.6875,0.31149,3.25,17,12,12,1.0,0.705882,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-086,LlamaIndex,llm_rag_agent,18,565,0.031858,0.351852,0.544118,0.249535,2.941176,18,17,17,1.0,0.944444,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-087,LangGraph,llm_rag_agent,17,565,0.030088,0.392157,0.75,0.318476,3.466667,17,15,15,1.0,0.882353,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-088,GPT,llm_rag_agent,10,565,0.017699,0.333333,0.5,0.225516,2.777778,10,9,9,1.0,0.9,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-089,Hadoop,data_pipeline_stream,10,565,0.017699,0.37037,0.75,0.307924,3.5,9,6,6,0.9,0.6,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-090,AWS,cloud_platform,106,565,0.187611,0.466667,0.571429,0.358567,3.0,85,56,56,0.801887,0.528302,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-091,Gemini,llm_rag_agent,8,565,0.014159,0.375,0.571429,0.253508,3.0,8,7,7,1.0,0.875,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-092,Databricks,data_pipeline_stream,6,565,0.010619,0.444444,0.55,0.259199,3.0,6,5,5,1.0,0.833333,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-093,YOLO,cv_nlp,22,565,0.038938,0.454545,0.6,0.290378,3.15,22,20,20,1.0,0.909091,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-094,Azure,cloud_platform,37,565,0.065487,0.396396,0.684783,0.317457,3.347826,37,23,23,1.0,0.621622,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-095,GCP,cloud_platform,57,565,0.100885,0.446541,0.633333,0.329751,3.2,53,30,30,0.929825,0.526316,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-096,SageMaker,cloud_platform,9,565,0.015929,0.37037,0.5,0.232039,,9,3,3,1.0,0.333333,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-097,Llama,llm_rag_agent,11,565,0.019469,0.363636,0.65,0.277462,3.2,11,10,10,1.0,0.909091,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-102,Cassandra,sql_db,1,565,0.00177,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-104,Flink,data_pipeline_stream,5,565,0.00885,0.4,0.6875,0.290675,,5,4,4,1.0,0.8,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-105,AI Agent,llm_rag_agent,6,565,0.010619,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-107,ELT,data_pipeline_stream,7,565,0.012389,0.333333,0.5,0.222861,2.666667,7,6,6,1.0,0.857143,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-114,Snowflake,cloud_platform,4,565,0.00708,0.333333,0.5,0.220206,,4,4,4,1.0,1.0,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-121,NestJS,web_serving,4,565,0.00708,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-122,Node.js,web_serving,12,565,0.021239,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-123,REST API,web_serving,34,565,0.060177,0.383333,0.660714,0.304969,3.142857,20,14,14,0.588235,0.411765,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-126,Object Detection,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-127,Segmentation,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-128,Pose Estimation,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-132,LightGBM,ml_data_lib,12,565,0.021239,0.333333,0.583333,0.252286,3.0,12,9,9,1.0,0.75,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-134,OCR,cv_nlp,7,565,0.012389,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-137,Spring,web_serving,20,565,0.035398,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-142,Spring Boot,web_serving,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-144,Pinecone,sql_db,1,565,0.00177,0.333333,,0.096502,,1,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-145,FAISS,sql_db,7,565,0.012389,0.47619,0.321429,0.197861,2.285714,7,7,7,1.0,1.0,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-146,Flask,web_serving,15,565,0.026549,0.333333,0.388889,0.196608,2.555556,14,9,9,0.933333,0.6,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-147,PostgreSQL,sql_db,32,565,0.056637,0.382716,0.5,0.254862,2.684211,27,19,19,0.84375,0.59375,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-148,SQLite,sql_db,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-149,Redis,sql_db,22,565,0.038938,0.333333,0.25,0.161136,2.0,7,6,6,0.318182,0.272727,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-150,Milvus,sql_db,5,565,0.00885,0.333333,0.4,0.191091,2.6,5,5,5,1.0,1.0,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-151,Django,web_serving,15,565,0.026549,0.4,0.5625,0.262024,2.875,10,8,8,0.666667,0.533333,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-152,gRPC,web_serving,6,565,0.010619,0.333333,0.625,0.259476,,6,4,4,1.0,0.666667,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-155,NoSQL,sql_db,15,565,0.026549,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-156,MySQL,sql_db,25,565,0.044248,0.380952,0.386364,0.214223,2.363636,14,11,11,0.56,0.44,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-157,ChromaDB,sql_db,2,565,0.00354,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-159,MongoDB,sql_db,15,565,0.026549,0.333333,0.8125,0.323691,,7,4,4,0.466667,0.266667,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-160,Haystack,llm_rag_agent,1,565,0.00177,0.333333,0.5,0.217552,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-164,Nginx,web_serving,4,565,0.00708,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-167,RDBMS,sql_db,7,565,0.012389,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-170,DynamoDB,sql_db,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-173,MSSQL,sql_db,1,565,0.00177,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-177,Express,web_serving,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-178,Oracle,sql_db,3,565,0.00531,0.333333,0.25,0.144322,,2,1,1,0.666667,0.333333,FMR,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-179,JAX,dl_framework,9,565,0.015929,0.37037,0.625,0.269539,3.0,9,6,6,1.0,0.666667,FMR,1,pending
+JOB-01,머신러닝 엔지니어,SKILL-181,MariaDB,sql_db,1,565,0.00177,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-184,WebSocket,web_serving,2,565,0.00354,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-185,ASP.NET,web_serving,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-190,RabbitMQ,data_pipeline_stream,6,565,0.010619,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-200,GraphQL,web_serving,5,565,0.00885,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-217,Serverless,cloud_platform,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-230,3D Object Detection,cv_nlp,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-239,Firestore,sql_db,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-242,MediaPipe,cv_nlp,1,565,0.00177,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-01,머신러닝 엔지니어,SKILL-245,SciPy,ml_data_lib,0,565,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-004,Airflow,data_pipeline_stream,28,837,0.033453,0.369048,0.516667,0.245536,2.866667,28,15,15,1.0,0.535714,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-005,AutoGen,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-006,BERT,cv_nlp,47,837,0.056153,0.375,0.65,0.298076,3.2,8,5,5,0.170213,0.106383,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-010,CNN,cv_nlp,98,837,0.117085,0.382514,0.519737,0.290966,2.842105,61,38,38,0.622449,0.387755,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-013,Cloud,cloud_platform,71,837,0.084827,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-015,Computer Vision,cv_nlp,177,837,0.21147,0.504587,0.735294,0.42724,3.352941,109,51,51,0.615819,0.288136,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-022,Docker,container_orchestration,158,837,0.188769,0.403333,0.495763,0.32378,2.779661,100,59,59,0.632911,0.373418,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-024,ETL,data_pipeline_stream,5,837,0.005974,0.333333,1.0,0.369654,,5,1,1,1.0,0.2,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-025,Embeddings,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-027,Feature Stores,data_pipeline_stream,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-028,Fine-tuning,llm_rag_agent,101,837,0.120669,0.446809,0.466667,0.289696,2.666667,47,15,15,0.465347,0.148515,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-030,GenAI APIs,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-032,Hugging Face,cv_nlp,74,837,0.088411,0.384615,0.791667,0.358629,3.5,13,6,6,0.175676,0.081081,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-033,Image Processing,cv_nlp,37,837,0.044205,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-034,Kubernetes,container_orchestration,75,837,0.089606,0.390805,0.557692,0.290271,3.0,58,26,26,0.773333,0.346667,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-035,LLM,llm_rag_agent,192,837,0.229391,0.719298,0.597458,0.437792,3.016949,152,59,59,0.791667,0.307292,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-036,LLM APIs,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-037,LLM Fine-tuning,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-038,LLM Integration,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-039,LangChain,llm_rag_agent,39,837,0.046595,0.384615,0.6875,0.306471,3.25,39,24,24,1.0,0.615385,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-048,NLP,cv_nlp,73,837,0.087216,0.490476,0.616667,0.326703,3.033333,70,30,30,0.958904,0.410959,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-051,OpenCV,cv_nlp,177,837,0.21147,0.460055,0.689873,0.404708,3.253165,121,79,79,0.683616,0.446328,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-054,Prompt Engineering,llm_rag_agent,12,837,0.014337,0.333333,0.53125,0.23321,2.75,12,8,8,1.0,0.666667,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-056,PyTorch,dl_framework,584,837,0.69773,0.405382,0.714481,0.644286,3.273224,384,183,183,0.657534,0.313356,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-058,RAG,llm_rag_agent,68,837,0.081243,0.588235,0.577586,0.331544,2.965517,68,29,29,1.0,0.426471,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-061,SQL,sql_db,91,837,0.108722,0.434783,0.617647,0.326611,3.0,23,17,17,0.252747,0.186813,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-062,Scikit-learn,ml_data_lib,29,837,0.034648,0.378788,0.7,0.303081,3.2,22,15,15,0.758621,0.517241,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-065,Spark,data_pipeline_stream,21,837,0.02509,0.37037,0.607143,0.268762,3.142857,18,7,7,0.857143,0.333333,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-069,TensorFlow,dl_framework,313,837,0.373955,0.372061,0.75,0.486389,3.370968,241,124,124,0.769968,0.396166,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-071,Text Processing,cv_nlp,37,837,0.044205,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-072,Tool Use,llm_rag_agent,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-073,Transformer,cv_nlp,64,837,0.076464,0.366667,0.681818,0.316111,3.181818,20,11,11,0.3125,0.171875,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-074,Vector DB,sql_db,6,837,0.007168,0.333333,0.5,0.220251,,2,2,2,0.333333,0.333333,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-075,Vision-Language Models,cv_nlp,49,837,0.058542,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-076,dbt,data_pipeline_stream,2,837,0.002389,0.333333,,0.096945,,2,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-077,Pandas,ml_data_lib,27,837,0.032258,0.376812,0.519231,0.247261,2.769231,23,13,13,0.851852,0.481481,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-078,NumPy,ml_data_lib,29,837,0.034648,0.371795,0.486111,0.237516,2.666667,26,18,18,0.896552,0.62069,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-079,XGBoost,ml_data_lib,3,837,0.003584,0.333333,1.0,0.368459,,3,2,2,1.0,0.666667,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-080,Kafka,data_pipeline_stream,5,837,0.005974,0.333333,0.75,0.294654,,5,4,4,1.0,0.8,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-081,Keras,dl_framework,23,837,0.027479,0.362319,0.785714,0.321918,3.428571,23,14,14,1.0,0.608696,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-082,FastAPI,web_serving,50,837,0.059737,0.418605,0.47,0.25459,2.68,43,25,25,0.86,0.5,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-083,RNN,cv_nlp,11,837,0.013142,0.424242,0.678571,0.294991,3.142857,11,7,7,1.0,0.636364,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-084,OpenAI,llm_rag_agent,14,837,0.016726,0.380952,0.916667,0.359554,3.833333,14,6,6,1.0,0.428571,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-085,Claude,llm_rag_agent,23,837,0.027479,0.42029,0.46875,0.238423,2.75,23,8,8,1.0,0.347826,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-086,LlamaIndex,llm_rag_agent,16,837,0.019116,0.355556,0.613636,0.26476,3.090909,15,11,11,0.9375,0.6875,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-087,LangGraph,llm_rag_agent,16,837,0.019116,0.416667,0.59375,0.271016,3.0,16,8,8,1.0,0.5,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-088,GPT,llm_rag_agent,13,837,0.015532,0.358974,0.625,0.267061,3.166667,13,6,6,1.0,0.461538,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-089,Hadoop,data_pipeline_stream,10,837,0.011947,0.37037,0.7,0.290048,3.4,9,5,5,0.9,0.5,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-090,AWS,cloud_platform,116,837,0.13859,0.429293,0.5,0.305154,2.857143,66,28,28,0.568966,0.241379,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-091,Gemini,llm_rag_agent,13,837,0.015532,0.358974,0.541667,0.242061,3.0,13,6,6,1.0,0.461538,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-092,Databricks,data_pipeline_stream,4,837,0.004779,0.333333,0.5,0.219056,,4,3,3,1.0,0.75,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-093,YOLO,cv_nlp,51,837,0.060932,0.510204,0.632812,0.322351,3.125,49,32,32,0.960784,0.627451,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-094,Azure,cloud_platform,32,837,0.038232,0.365591,0.613636,0.276325,3.181818,31,11,11,0.96875,0.34375,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-095,GCP,cloud_platform,57,837,0.0681,0.371795,0.5625,0.277159,3.05,52,20,20,0.912281,0.350877,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-096,SageMaker,cloud_platform,6,837,0.007168,0.388889,0.5,0.231362,,6,1,1,1.0,0.166667,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-097,Llama,llm_rag_agent,11,837,0.013142,0.333333,0.75,0.298238,3.4,11,5,5,1.0,0.454545,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-102,Cassandra,sql_db,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-104,Flink,data_pipeline_stream,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-105,AI Agent,llm_rag_agent,2,837,0.002389,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-107,ELT,data_pipeline_stream,1,837,0.001195,0.333333,1.0,0.367264,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-114,Snowflake,cloud_platform,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-121,NestJS,web_serving,4,837,0.004779,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-122,Node.js,web_serving,23,837,0.027479,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-123,REST API,web_serving,24,837,0.028674,0.404762,0.555556,0.261956,2.888889,14,9,9,0.583333,0.375,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-126,Object Detection,cv_nlp,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-127,Segmentation,cv_nlp,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-128,Pose Estimation,cv_nlp,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-132,LightGBM,ml_data_lib,2,837,0.002389,0.333333,1.0,0.367861,,2,2,2,1.0,1.0,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-134,OCR,cv_nlp,10,837,0.011947,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-137,Spring,web_serving,32,837,0.038232,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-142,Spring Boot,web_serving,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-144,Pinecone,sql_db,4,837,0.004779,0.333333,0.5,0.219056,,4,1,1,1.0,0.25,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-145,FAISS,sql_db,11,837,0.013142,0.515152,0.4375,0.240851,2.5,11,8,8,1.0,0.727273,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-146,Flask,web_serving,16,837,0.019116,0.333333,0.472222,0.217891,2.777778,10,9,9,0.625,0.5625,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-147,PostgreSQL,sql_db,25,837,0.029869,0.333333,0.65625,0.278476,3.125,16,8,8,0.64,0.32,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-148,SQLite,sql_db,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-149,Redis,sql_db,20,837,0.023895,0.333333,0.75,0.303614,,6,3,3,0.3,0.15,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-150,Milvus,sql_db,7,837,0.008363,0.380952,0.4375,0.211622,,7,4,4,1.0,0.571429,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-151,Django,web_serving,12,837,0.014337,0.5,0.375,0.219668,,4,4,4,0.333333,0.333333,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-152,gRPC,web_serving,11,837,0.013142,0.393939,0.625,0.272859,3.0,11,6,6,1.0,0.545455,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-155,NoSQL,sql_db,15,837,0.017921,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-156,MySQL,sql_db,22,837,0.026284,0.375,0.5,0.238142,2.666667,8,6,6,0.363636,0.272727,FMR,1,pending
+JOB-02,딥러닝 엔지니어,SKILL-157,ChromaDB,sql_db,2,837,0.002389,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-159,MongoDB,sql_db,16,837,0.019116,0.333333,0.5,0.226225,,4,3,3,0.25,0.1875,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-160,Haystack,llm_rag_agent,1,837,0.001195,0.333333,,0.096091,,1,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-164,Nginx,web_serving,3,837,0.003584,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-167,RDBMS,sql_db,18,837,0.021505,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-170,DynamoDB,sql_db,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-173,MSSQL,sql_db,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-177,Express,web_serving,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-178,Oracle,sql_db,6,837,0.007168,0.333333,0.25,0.145251,,1,1,1,0.166667,0.166667,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-179,JAX,dl_framework,11,837,0.013142,0.363636,0.25,0.154298,,11,3,3,1.0,0.272727,FMR,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-181,MariaDB,sql_db,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-184,WebSocket,web_serving,4,837,0.004779,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-185,ASP.NET,web_serving,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-190,RabbitMQ,data_pipeline_stream,7,837,0.008363,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-200,GraphQL,web_serving,4,837,0.004779,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-217,Serverless,cloud_platform,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-230,3D Object Detection,cv_nlp,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-239,Firestore,sql_db,0,837,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-242,MediaPipe,cv_nlp,1,837,0.001195,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-02,딥러닝 엔지니어,SKILL-245,SciPy,ml_data_lib,1,837,0.001195,0.333333,,0.096091,,1,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-004,Airflow,data_pipeline_stream,41,443,0.092551,0.433333,0.589286,0.309728,3.071429,40,14,14,0.97561,0.341463,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-005,AutoGen,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-006,BERT,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-010,CNN,cv_nlp,4,443,0.009029,0.333333,,0.101688,,4,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-013,Cloud,cloud_platform,43,443,0.097065,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-015,Computer Vision,cv_nlp,14,443,0.031603,0.363636,0.6875,0.294779,,11,4,4,0.785714,0.285714,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-022,Docker,container_orchestration,71,443,0.160271,0.465278,0.62037,0.359302,3.037037,48,27,27,0.676056,0.380282,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-024,ETL,data_pipeline_stream,18,443,0.040632,0.425926,0.8125,0.349251,,18,4,4,1.0,0.222222,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-025,Embeddings,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-027,Feature Stores,data_pipeline_stream,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-028,Fine-tuning,llm_rag_agent,12,443,0.027088,0.472222,0.375,0.220488,,12,2,2,1.0,0.166667,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-030,GenAI APIs,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-032,Hugging Face,cv_nlp,9,443,0.020316,0.333333,0.25,0.151825,,5,1,1,0.555556,0.111111,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-033,Image Processing,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-034,Kubernetes,container_orchestration,55,443,0.124153,0.441176,0.533333,0.310312,2.8,34,15,15,0.618182,0.272727,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-035,LLM,llm_rag_agent,94,443,0.21219,0.702128,0.574324,0.418818,3.0,94,37,37,1.0,0.393617,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-036,LLM APIs,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-037,LLM Fine-tuning,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-038,LLM Integration,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-039,LangChain,llm_rag_agent,19,443,0.042889,0.403509,0.875,0.364646,3.666667,19,6,6,1.0,0.315789,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-048,NLP,cv_nlp,40,443,0.090293,0.419048,0.433333,0.258956,2.6,35,15,15,0.875,0.375,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-051,OpenCV,cv_nlp,15,443,0.03386,0.388889,0.678571,0.298279,3.142857,12,7,7,0.8,0.466667,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-054,Prompt Engineering,llm_rag_agent,3,443,0.006772,0.444444,1.0,0.392275,,3,1,1,1.0,0.333333,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-056,PyTorch,dl_framework,112,443,0.252822,0.377778,0.738636,0.423557,3.340909,105,44,44,0.9375,0.392857,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-058,RAG,llm_rag_agent,45,443,0.10158,0.548148,0.475,0.30292,2.75,45,20,20,1.0,0.444444,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-061,SQL,sql_db,209,443,0.471783,0.475694,0.75,0.556031,3.369565,96,46,46,0.45933,0.220096,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-062,Scikit-learn,ml_data_lib,84,443,0.189616,0.385417,0.675,0.374391,3.15,32,20,20,0.380952,0.238095,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-065,Spark,data_pipeline_stream,29,443,0.065463,0.466667,0.75,0.351065,3.5,25,8,8,0.862069,0.275862,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-069,TensorFlow,dl_framework,74,443,0.167043,0.353846,0.782258,0.388968,3.451613,65,31,31,0.878378,0.418919,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-071,Text Processing,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-072,Tool Use,llm_rag_agent,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-073,Transformer,cv_nlp,3,443,0.006772,0.333333,0.5,0.220053,,3,3,3,1.0,1.0,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-074,Vector DB,sql_db,6,443,0.013544,0.333333,,0.104912,,2,0,0,0.333333,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-075,Vision-Language Models,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-076,dbt,data_pipeline_stream,6,443,0.013544,0.5,,0.152531,,6,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-077,Pandas,ml_data_lib,27,443,0.060948,0.36,0.673077,0.304397,3.153846,25,13,13,0.925926,0.481481,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-078,NumPy,ml_data_lib,26,443,0.058691,0.36,0.642857,0.294203,3.071429,25,14,14,0.961538,0.538462,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-079,XGBoost,ml_data_lib,6,443,0.013544,0.444444,0.5,0.245661,,6,3,3,1.0,0.5,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-080,Kafka,data_pipeline_stream,17,443,0.038375,0.431373,0.5,0.255462,2.833333,17,6,6,1.0,0.352941,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-081,Keras,dl_framework,6,443,0.013544,0.333333,1.0,0.373439,4.0,6,5,5,1.0,0.833333,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-082,FastAPI,web_serving,32,443,0.072235,0.407407,0.653846,0.313753,3.076923,27,13,13,0.84375,0.40625,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-083,RNN,cv_nlp,2,443,0.004515,0.333333,,0.098463,,2,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-084,OpenAI,llm_rag_agent,11,443,0.024831,0.424242,0.833333,0.347264,,11,3,3,1.0,0.272727,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-085,Claude,llm_rag_agent,22,443,0.049661,0.454545,0.535714,0.276454,2.857143,22,7,7,1.0,0.318182,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-086,LlamaIndex,llm_rag_agent,3,443,0.006772,0.444444,1.0,0.392275,,3,1,1,1.0,0.333333,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-087,LangGraph,llm_rag_agent,13,443,0.029345,0.410256,0.625,0.284224,3.0,13,6,6,1.0,0.461538,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-088,GPT,llm_rag_agent,2,443,0.004515,0.5,0.25,0.177257,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-089,Hadoop,data_pipeline_stream,10,443,0.022573,0.375,0.666667,0.286287,,8,3,3,0.8,0.3,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-090,AWS,cloud_platform,104,443,0.234763,0.470588,0.696429,0.420428,3.25,68,28,28,0.653846,0.269231,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-091,Gemini,llm_rag_agent,9,443,0.020316,0.481481,0.833333,0.356454,,9,3,3,1.0,0.333333,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-092,Databricks,data_pipeline_stream,5,443,0.011287,0.4,0.25,0.160643,,5,1,1,1.0,0.2,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-093,YOLO,cv_nlp,7,443,0.015801,0.619048,0.5,0.28171,,7,3,3,1.0,0.428571,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-094,Azure,cloud_platform,30,443,0.06772,0.402299,0.642857,0.307177,3.214286,29,14,14,0.966667,0.466667,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-095,GCP,cloud_platform,52,443,0.117381,0.413333,0.75,0.366357,3.444444,50,18,18,0.961538,0.346154,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-096,SageMaker,cloud_platform,4,443,0.009029,0.416667,0.5,0.237848,,4,1,1,1.0,0.25,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-097,Llama,llm_rag_agent,3,443,0.006772,0.444444,1.0,0.392275,,3,2,2,1.0,0.666667,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-102,Cassandra,sql_db,2,443,0.004515,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-104,Flink,data_pipeline_stream,5,443,0.011287,0.466667,0.75,0.323977,,5,2,2,1.0,0.4,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-105,AI Agent,llm_rag_agent,1,443,0.002257,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-107,ELT,data_pipeline_stream,8,443,0.018059,0.416667,1.0,0.392363,,8,2,2,1.0,0.25,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-114,Snowflake,cloud_platform,8,443,0.018059,0.458333,0.25,0.175696,,8,3,3,1.0,0.375,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-121,NestJS,web_serving,5,443,0.011287,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-122,Node.js,web_serving,19,443,0.042889,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-123,REST API,web_serving,21,443,0.047404,0.416667,0.55,0.272035,2.8,8,5,5,0.380952,0.238095,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-126,Object Detection,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-127,Segmentation,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-128,Pose Estimation,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-132,LightGBM,ml_data_lib,7,443,0.015801,0.333333,0.5,0.224567,,7,4,4,1.0,0.571429,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-134,OCR,cv_nlp,2,443,0.004515,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-137,Spring,web_serving,28,443,0.063205,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-142,Spring Boot,web_serving,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-144,Pinecone,sql_db,3,443,0.006772,0.333333,,0.100075,,3,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-145,FAISS,sql_db,3,443,0.006772,0.666667,1.0,0.436719,,3,1,1,1.0,0.333333,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-146,Flask,web_serving,2,443,0.004515,0.333333,,0.098463,,1,0,0,0.5,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-147,PostgreSQL,sql_db,29,443,0.065463,0.373333,0.541667,0.269898,2.777778,25,18,18,0.862069,0.62069,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-148,SQLite,sql_db,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-149,Redis,sql_db,13,443,0.029345,0.416667,,0.140009,,4,0,0,0.307692,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-150,Milvus,sql_db,2,443,0.004515,0.5,1.0,0.402257,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-151,Django,web_serving,12,443,0.027088,0.444444,0.8125,0.346183,,6,4,4,0.5,0.333333,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-152,gRPC,web_serving,2,443,0.004515,0.333333,,0.098463,,2,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-155,NoSQL,sql_db,14,443,0.031603,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-156,MySQL,sql_db,28,443,0.063205,0.392157,0.55,0.275034,2.8,17,10,10,0.607143,0.357143,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-157,ChromaDB,sql_db,1,443,0.002257,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-159,MongoDB,sql_db,16,443,0.036117,0.333333,0.5,0.234725,2.666667,11,6,6,0.6875,0.375,FMR,1,pending
+JOB-03,데이터 사이언티스트,SKILL-160,Haystack,llm_rag_agent,2,443,0.004515,0.333333,1.0,0.368924,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-03,데이터 사이언티스트,SKILL-164,Nginx,web_serving,1,443,0.002257,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-167,RDBMS,sql_db,8,443,0.018059,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-170,DynamoDB,sql_db,4,443,0.009029,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-173,MSSQL,sql_db,1,443,0.002257,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-177,Express,web_serving,2,443,0.004515,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-178,Oracle,sql_db,5,443,0.011287,0.333333,,0.1033,,1,0,0,0.2,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-179,JAX,dl_framework,1,443,0.002257,0.333333,,0.09685,,1,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-03,데이터 사이언티스트,SKILL-181,MariaDB,sql_db,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-184,WebSocket,web_serving,2,443,0.004515,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-185,ASP.NET,web_serving,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-190,RabbitMQ,data_pipeline_stream,5,443,0.011287,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-200,GraphQL,web_serving,2,443,0.004515,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-217,Serverless,cloud_platform,1,443,0.002257,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-230,3D Object Detection,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-239,Firestore,sql_db,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-242,MediaPipe,cv_nlp,0,443,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-03,데이터 사이언티스트,SKILL-245,SciPy,ml_data_lib,1,443,0.002257,0.333333,,0.09685,,1,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-04,데이터 엔지니어,SKILL-004,Airflow,data_pipeline_stream,232,581,0.399312,0.459829,0.625,0.479122,3.074468,195,94,94,0.840517,0.405172,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-005,AutoGen,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-006,BERT,cv_nlp,1,581,0.001721,0.333333,0.25,0.142527,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-010,CNN,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-013,Cloud,cloud_platform,40,581,0.068847,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-015,Computer Vision,cv_nlp,5,581,0.008606,0.333333,,0.101385,,4,0,0,0.8,0.0,FM_reweighted,0,pending
+JOB-04,데이터 엔지니어,SKILL-022,Docker,container_orchestration,169,581,0.290878,0.404199,0.494792,0.374716,2.708333,127,48,48,0.751479,0.284024,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-024,ETL,data_pipeline_stream,194,581,0.333907,0.467909,0.634058,0.450753,3.057971,161,69,69,0.829897,0.35567,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-025,Embeddings,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-027,Feature Stores,data_pipeline_stream,38,581,0.065404,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-028,Fine-tuning,llm_rag_agent,8,581,0.013769,0.416667,0.25,0.165218,,8,1,1,1.0,0.125,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-030,GenAI APIs,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-032,Hugging Face,cv_nlp,2,581,0.003442,0.333333,0.25,0.143388,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-033,Image Processing,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-034,Kubernetes,container_orchestration,201,581,0.345955,0.44213,0.513393,0.415421,2.785714,144,56,56,0.716418,0.278607,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-035,LLM,llm_rag_agent,150,581,0.258176,0.597778,0.486607,0.394625,2.714286,150,56,56,1.0,0.373333,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-036,LLM APIs,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-037,LLM Fine-tuning,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-038,LLM Integration,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-039,LangChain,llm_rag_agent,34,581,0.05852,0.411765,0.625,0.299113,3.2,34,10,10,1.0,0.294118,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-048,NLP,cv_nlp,22,581,0.037866,0.412698,0.5,0.251473,2.8,21,5,5,0.954545,0.227273,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-051,OpenCV,cv_nlp,6,581,0.010327,0.666667,0.416667,0.263497,,3,3,3,0.5,0.5,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-054,Prompt Engineering,llm_rag_agent,8,581,0.013769,0.333333,0.75,0.298551,,8,2,2,1.0,0.25,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-056,PyTorch,dl_framework,62,581,0.106713,0.373984,0.638889,0.31982,3.055556,41,18,18,0.66129,0.290323,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-058,RAG,llm_rag_agent,68,581,0.11704,0.54902,0.459677,0.306227,2.677419,68,31,31,1.0,0.455882,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-061,SQL,sql_db,296,581,0.509466,0.454167,0.747619,0.569852,3.342857,240,105,105,0.810811,0.35473,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-062,Scikit-learn,ml_data_lib,11,581,0.018933,0.375,0.4375,0.215716,,8,4,4,0.727273,0.363636,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-065,Spark,data_pipeline_stream,186,581,0.320138,0.458904,0.577206,0.425011,3.014706,146,68,68,0.784946,0.365591,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-069,TensorFlow,dl_framework,40,581,0.068847,0.344444,0.696429,0.312241,3.214286,30,14,14,0.75,0.35,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-071,Text Processing,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-072,Tool Use,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-073,Transformer,cv_nlp,1,581,0.001721,0.333333,0.25,0.142527,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-074,Vector DB,sql_db,17,581,0.02926,0.333333,0.25,0.156297,,2,1,1,0.117647,0.058824,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-075,Vision-Language Models,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-076,dbt,data_pipeline_stream,74,581,0.127367,0.45614,0.384615,0.270296,2.538462,38,13,13,0.513514,0.175676,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-077,Pandas,ml_data_lib,25,581,0.043029,0.346667,0.683333,0.295848,3.2,25,15,15,1.0,0.6,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-078,NumPy,ml_data_lib,14,581,0.024096,0.333333,0.71875,0.29434,3.25,11,8,8,0.785714,0.571429,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-079,XGBoost,ml_data_lib,2,581,0.003442,0.5,0.25,0.176721,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-080,Kafka,data_pipeline_stream,166,581,0.285714,0.442424,0.546429,0.395271,2.914286,165,70,70,0.993976,0.421687,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-081,Keras,dl_framework,4,581,0.006885,0.333333,1.0,0.370109,,4,4,4,1.0,1.0,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-082,FastAPI,web_serving,73,581,0.125645,0.460784,0.525,0.31248,2.766667,68,30,30,0.931507,0.410959,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-083,RNN,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-084,OpenAI,llm_rag_agent,23,581,0.039587,0.405797,0.5,0.250953,2.777778,23,9,9,1.0,0.391304,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-085,Claude,llm_rag_agent,65,581,0.111876,0.471795,0.558333,0.317797,2.9,65,30,30,1.0,0.461538,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-086,LlamaIndex,llm_rag_agent,11,581,0.018933,0.333333,0.5,0.226133,3.0,11,6,6,1.0,0.545455,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-087,LangGraph,llm_rag_agent,20,581,0.034423,0.483333,0.607143,0.296021,3.0,20,7,7,1.0,0.35,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-088,GPT,llm_rag_agent,4,581,0.006885,0.333333,0.25,0.145109,,4,1,1,1.0,0.25,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-089,Hadoop,data_pipeline_stream,52,581,0.089501,0.427536,0.71875,0.345883,3.416667,46,24,24,0.884615,0.461538,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-090,AWS,cloud_platform,300,581,0.516351,0.528871,0.509091,0.516677,2.781818,254,110,110,0.846667,0.366667,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-091,Gemini,llm_rag_agent,15,581,0.025818,0.511111,0.416667,0.240131,2.555556,15,9,9,1.0,0.6,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-092,Databricks,data_pipeline_stream,56,581,0.096386,0.60119,0.405172,0.289983,2.586207,56,29,29,1.0,0.517857,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-093,YOLO,cv_nlp,3,581,0.005164,0.333333,0.5,0.219248,,3,1,1,1.0,0.333333,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-094,Azure,cloud_platform,73,581,0.125645,0.434343,0.492857,0.297549,2.828571,66,35,35,0.90411,0.479452,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-095,GCP,cloud_platform,134,581,0.230637,0.440104,0.494186,0.351595,2.790698,128,43,43,0.955224,0.320896,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-096,SageMaker,cloud_platform,3,581,0.005164,0.333333,0.5,0.219248,,3,1,1,1.0,0.333333,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-097,Llama,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-102,Cassandra,sql_db,4,581,0.006885,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-104,Flink,data_pipeline_stream,56,581,0.096386,0.452381,0.671875,0.340231,3.25,56,16,16,1.0,0.285714,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-105,AI Agent,llm_rag_agent,3,581,0.005164,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-107,ELT,data_pipeline_stream,83,581,0.142857,0.429719,0.708333,0.369872,3.238095,83,42,42,1.0,0.506024,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-114,Snowflake,cloud_platform,60,581,0.10327,0.494444,0.459677,0.288427,2.741935,60,31,31,1.0,0.516667,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-121,NestJS,web_serving,30,581,0.051635,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-122,Node.js,web_serving,69,581,0.118761,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-123,REST API,web_serving,72,581,0.123924,0.444444,0.466667,0.290851,2.6,33,15,15,0.458333,0.208333,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-126,Object Detection,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-127,Segmentation,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-128,Pose Estimation,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-132,LightGBM,ml_data_lib,2,581,0.003442,0.333333,0.25,0.143388,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-134,OCR,cv_nlp,6,581,0.010327,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-137,Spring,web_serving,84,581,0.144578,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-142,Spring Boot,web_serving,2,581,0.003442,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-144,Pinecone,sql_db,8,581,0.013769,0.375,0.5,0.231885,,8,1,1,1.0,0.125,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-145,FAISS,sql_db,1,581,0.001721,0.666667,0.25,0.209194,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-146,Flask,web_serving,26,581,0.04475,0.438596,0.384615,0.225479,2.384615,19,13,13,0.730769,0.5,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-147,PostgreSQL,sql_db,118,581,0.203098,0.419142,0.487805,0.331719,2.634146,101,41,41,0.855932,0.347458,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-148,SQLite,sql_db,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-149,Redis,sql_db,92,581,0.158348,0.415459,0.475,0.304766,2.6,69,30,30,0.75,0.326087,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-150,Milvus,sql_db,10,581,0.017212,0.466667,0.75,0.326939,,10,2,2,1.0,0.2,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-151,Django,web_serving,32,581,0.055077,0.47619,0.410714,0.245991,2.428571,28,14,14,0.875,0.4375,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-152,gRPC,web_serving,10,581,0.017212,0.333333,0.25,0.150273,,10,1,1,1.0,0.1,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-155,NoSQL,sql_db,66,581,0.113597,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-156,MySQL,sql_db,101,581,0.173838,0.441315,0.509615,0.328067,2.692308,71,26,26,0.70297,0.257426,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-157,ChromaDB,sql_db,3,581,0.005164,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-159,MongoDB,sql_db,74,581,0.127367,0.45679,0.57,0.326041,2.88,54,25,25,0.72973,0.337838,FMR,1,pending
+JOB-04,데이터 엔지니어,SKILL-160,Haystack,llm_rag_agent,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-164,Nginx,web_serving,9,581,0.015491,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-167,RDBMS,sql_db,45,581,0.077453,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-170,DynamoDB,sql_db,7,581,0.012048,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-173,MSSQL,sql_db,4,581,0.006885,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-177,Express,web_serving,9,581,0.015491,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-178,Oracle,sql_db,21,581,0.036145,0.435897,0.625,0.292752,,13,2,2,0.619048,0.095238,FMR,0,pending
+JOB-04,데이터 엔지니어,SKILL-179,JAX,dl_framework,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-181,MariaDB,sql_db,9,581,0.015491,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-184,WebSocket,web_serving,10,581,0.017212,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-185,ASP.NET,web_serving,1,581,0.001721,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-190,RabbitMQ,data_pipeline_stream,23,581,0.039587,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-200,GraphQL,web_serving,12,581,0.020654,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-217,Serverless,cloud_platform,3,581,0.005164,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-230,3D Object Detection,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-239,Firestore,sql_db,1,581,0.001721,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-242,MediaPipe,cv_nlp,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-04,데이터 엔지니어,SKILL-245,SciPy,ml_data_lib,0,581,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-004,Airflow,data_pipeline_stream,34,965,0.035233,0.431373,0.65625,0.300766,3.208333,34,24,24,1.0,0.705882,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-005,AutoGen,llm_rag_agent,44,965,0.045596,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-006,BERT,cv_nlp,10,965,0.010363,0.4,0.785714,0.320896,3.571429,10,7,7,1.0,0.7,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-010,CNN,cv_nlp,9,965,0.009326,0.444444,0.666667,0.293552,3.166667,9,6,6,1.0,0.666667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-013,Cloud,cloud_platform,111,965,0.115026,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-015,Computer Vision,cv_nlp,20,965,0.020725,0.47619,0.833333,0.355601,3.666667,14,6,6,0.7,0.3,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-022,Docker,container_orchestration,226,965,0.234197,0.450617,0.628571,0.395793,3.142857,162,105,105,0.716814,0.464602,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-024,ETL,data_pipeline_stream,23,965,0.023834,0.434783,0.653846,0.295027,3.153846,23,13,13,1.0,0.565217,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-025,Embeddings,llm_rag_agent,36,965,0.037306,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-027,Feature Stores,data_pipeline_stream,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-028,Fine-tuning,llm_rag_agent,184,965,0.190674,0.400901,0.525641,0.333209,2.820513,74,39,39,0.402174,0.211957,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-030,GenAI APIs,llm_rag_agent,58,965,0.060104,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-032,Hugging Face,cv_nlp,50,965,0.051813,0.392857,0.708333,0.316978,3.388889,28,18,18,0.56,0.36,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-033,Image Processing,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-034,Kubernetes,container_orchestration,124,965,0.128497,0.447447,0.631944,0.343322,3.152778,111,72,72,0.895161,0.580645,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-035,LLM,llm_rag_agent,608,965,0.630052,0.800766,0.735714,0.695893,3.365079,522,315,315,0.858553,0.518092,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-036,LLM APIs,llm_rag_agent,103,965,0.106736,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-037,LLM Fine-tuning,llm_rag_agent,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-038,LLM Integration,llm_rag_agent,52,965,0.053886,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-039,LangChain,llm_rag_agent,319,965,0.33057,0.401107,0.679936,0.449487,3.286624,241,157,157,0.755486,0.492163,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-048,NLP,cv_nlp,148,965,0.153368,0.488372,0.739796,0.396297,3.387755,86,49,49,0.581081,0.331081,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-051,OpenCV,cv_nlp,18,965,0.018653,0.422222,0.545455,0.257407,2.909091,15,11,11,0.833333,0.611111,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-054,Prompt Engineering,llm_rag_agent,161,965,0.166839,0.37931,0.587838,0.335633,2.945946,58,37,37,0.360248,0.229814,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-056,PyTorch,dl_framework,185,965,0.19171,0.401515,0.765432,0.405788,3.419753,132,81,81,0.713514,0.437838,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-058,RAG,llm_rag_agent,468,965,0.484974,0.62963,0.64257,0.561184,3.156627,405,249,249,0.865385,0.532051,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-061,SQL,sql_db,148,965,0.153368,0.429224,0.773585,0.394604,3.45283,73,53,53,0.493243,0.358108,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-062,Scikit-learn,ml_data_lib,12,965,0.012435,0.363636,0.625,0.266445,3.0,11,10,10,0.916667,0.833333,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-065,Spark,data_pipeline_stream,24,965,0.02487,0.460317,0.557692,0.271806,3.0,21,13,13,0.875,0.541667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-069,TensorFlow,dl_framework,74,965,0.076684,0.360215,0.816176,0.355238,3.558824,62,34,34,0.837838,0.459459,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-071,Text Processing,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-072,Tool Use,llm_rag_agent,44,965,0.045596,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-073,Transformer,cv_nlp,33,965,0.034197,0.353535,0.601852,0.268361,3.0,33,27,27,1.0,0.818182,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-074,Vector DB,sql_db,188,965,0.194819,0.380952,0.5,0.3236,2.818182,14,11,11,0.074468,0.058511,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-075,Vision-Language Models,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-076,dbt,data_pipeline_stream,2,965,0.002073,0.5,0.25,0.176036,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-077,Pandas,ml_data_lib,15,965,0.015544,0.358974,0.666667,0.279567,3.111111,13,9,9,0.866667,0.6,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-078,NumPy,ml_data_lib,7,965,0.007254,0.333333,0.625,0.257794,3.0,7,6,6,1.0,0.857143,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-079,XGBoost,ml_data_lib,1,965,0.001036,0.333333,1.0,0.367185,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-080,Kafka,data_pipeline_stream,33,965,0.034197,0.40625,0.544118,0.261584,2.941176,32,17,17,0.969697,0.515152,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-081,Keras,dl_framework,2,965,0.002073,0.333333,,0.096718,,2,0,0,1.0,0.0,FM_reweighted,0,pending
+JOB-05,LLM 엔지니어,SKILL-082,FastAPI,web_serving,150,965,0.15544,0.475177,0.623626,0.359844,3.065934,141,91,91,0.94,0.606667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-083,RNN,cv_nlp,4,965,0.004145,0.583333,1.0,0.418739,,4,3,3,1.0,0.75,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-084,OpenAI,llm_rag_agent,143,965,0.148187,0.428904,0.667582,0.360149,3.230769,143,91,91,1.0,0.636364,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-085,Claude,llm_rag_agent,157,965,0.162694,0.477707,0.711957,0.390476,3.326087,157,92,92,1.0,0.585987,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-086,LlamaIndex,llm_rag_agent,111,965,0.115026,0.361635,0.63961,0.321723,3.194805,106,77,77,0.954955,0.693694,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-087,LangGraph,llm_rag_agent,140,965,0.145078,0.461905,0.720238,0.380991,3.357143,140,84,84,1.0,0.6,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-088,GPT,llm_rag_agent,40,965,0.041451,0.35,0.6375,0.281975,3.1,40,20,20,1.0,0.5,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-089,Hadoop,data_pipeline_stream,9,965,0.009326,0.416667,0.5,0.237997,3.0,8,6,6,0.888889,0.666667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-090,AWS,cloud_platform,211,965,0.218653,0.456722,0.583333,0.375671,3.036036,181,111,111,0.85782,0.526066,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-091,Gemini,llm_rag_agent,64,965,0.066321,0.463542,0.544872,0.28933,2.923077,64,39,39,1.0,0.609375,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-092,Databricks,data_pipeline_stream,17,965,0.017617,0.54902,0.5,0.268612,2.923077,17,13,13,1.0,0.764706,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-093,YOLO,cv_nlp,11,965,0.011399,0.454545,0.5625,0.265359,3.0,11,8,8,1.0,0.727273,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-094,Azure,cloud_platform,84,965,0.087047,0.429167,0.636364,0.320266,3.181818,80,55,55,0.952381,0.654762,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-095,GCP,cloud_platform,110,965,0.11399,0.426791,0.617424,0.32758,3.136364,107,66,66,0.972727,0.6,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-096,SageMaker,cloud_platform,8,965,0.00829,0.416667,0.785714,0.323193,3.571429,8,7,7,1.0,0.875,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-097,Llama,llm_rag_agent,39,965,0.040415,0.367521,0.693182,0.301666,3.272727,39,22,22,1.0,0.564103,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-102,Cassandra,sql_db,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-104,Flink,data_pipeline_stream,4,965,0.004145,0.333333,0.75,0.293739,,4,2,2,1.0,0.5,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-105,AI Agent,llm_rag_agent,48,965,0.049741,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-107,ELT,data_pipeline_stream,8,965,0.00829,0.458333,0.714286,0.310097,3.285714,8,7,7,1.0,0.875,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-114,Snowflake,cloud_platform,9,965,0.009326,0.444444,0.416667,0.218552,2.666667,9,6,6,1.0,0.666667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-121,NestJS,web_serving,24,965,0.02487,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-122,Node.js,web_serving,64,965,0.066321,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-123,REST API,web_serving,101,965,0.104663,0.378995,0.773148,0.360075,3.407407,73,54,54,0.722772,0.534653,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-126,Object Detection,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-127,Segmentation,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-128,Pose Estimation,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-132,LightGBM,ml_data_lib,2,965,0.002073,0.333333,1.0,0.367703,,2,1,1,1.0,0.5,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-134,OCR,cv_nlp,17,965,0.017617,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-137,Spring,web_serving,56,965,0.058031,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-142,Spring Boot,web_serving,2,965,0.002073,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-144,Pinecone,sql_db,48,965,0.049741,0.361111,0.572581,0.268867,3.0,48,31,31,1.0,0.645833,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-145,FAISS,sql_db,35,965,0.036269,0.419048,0.491667,0.249444,2.733333,35,30,30,1.0,0.857143,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-146,Flask,web_serving,18,965,0.018653,0.333333,0.666667,0.275993,3.166667,17,12,12,0.944444,0.666667,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-147,PostgreSQL,sql_db,89,965,0.092228,0.434211,0.615,0.317456,3.02,76,50,50,0.853933,0.561798,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-148,SQLite,sql_db,1,965,0.001036,0.333333,0.25,0.142185,,1,1,1,1.0,1.0,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-149,Redis,sql_db,46,965,0.047668,0.459459,0.673913,0.3179,3.173913,37,23,23,0.804348,0.5,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-150,Milvus,sql_db,50,965,0.051813,0.413333,0.476562,0.251542,2.75,50,32,32,1.0,0.64,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-151,Django,web_serving,21,965,0.021762,0.444444,0.8,0.33977,3.5,15,10,10,0.714286,0.47619,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-152,gRPC,web_serving,17,965,0.017617,0.411765,0.416667,0.216161,2.555556,17,9,9,1.0,0.529412,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-155,NoSQL,sql_db,23,965,0.023834,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-156,MySQL,sql_db,47,965,0.048705,0.423077,0.578947,0.282652,2.894737,26,19,19,0.553191,0.404255,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-157,ChromaDB,sql_db,16,965,0.01658,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-159,MongoDB,sql_db,34,965,0.035233,0.391304,0.727273,0.314059,3.363636,23,11,11,0.676471,0.323529,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-160,Haystack,llm_rag_agent,6,965,0.006218,0.333333,0.7,0.279775,3.4,6,5,5,1.0,0.833333,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-164,Nginx,web_serving,8,965,0.00829,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-167,RDBMS,sql_db,18,965,0.018653,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-170,DynamoDB,sql_db,5,965,0.005181,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-173,MSSQL,sql_db,6,965,0.006218,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-177,Express,web_serving,7,965,0.007254,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-178,Oracle,sql_db,16,965,0.01658,0.4,0.65,0.28329,3.2,10,5,5,0.625,0.3125,FMR,1,pending
+JOB-05,LLM 엔지니어,SKILL-179,JAX,dl_framework,4,965,0.004145,0.333333,1.0,0.368739,,4,4,4,1.0,1.0,FMR,0,pending
+JOB-05,LLM 엔지니어,SKILL-181,MariaDB,sql_db,5,965,0.005181,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-184,WebSocket,web_serving,7,965,0.007254,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-185,ASP.NET,web_serving,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-190,RabbitMQ,data_pipeline_stream,7,965,0.007254,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-200,GraphQL,web_serving,10,965,0.010363,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-217,Serverless,cloud_platform,1,965,0.001036,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-230,3D Object Detection,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-239,Firestore,sql_db,1,965,0.001036,,,,,0,0,0,0.0,0.0,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-242,MediaPipe,cv_nlp,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending
+JOB-05,LLM 엔지니어,SKILL-245,SciPy,ml_data_lib,0,965,0.0,,,,,0,0,0,,,unavailable,0,pending

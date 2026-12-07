@@ -1,0 +1,956 @@
+{
+  "version": "skill_dictionary_v3",
+  "original_rows": 30928,
+  "normalized_rows": 30909,
+  "unique_posting_skill_rows": 24617,
+  "skills_before": 97,
+  "skills_after": 245,
+  "new_skills": [
+    {
+      "skill_id": "SKILL-098",
+      "skill_name": "Elasticsearch",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-099",
+      "skill_name": "R",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-100",
+      "skill_name": "Go",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-101",
+      "skill_name": "Jupyter Notebook",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-102",
+      "skill_name": "Cassandra",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-103",
+      "skill_name": "Kubeflow",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-104",
+      "skill_name": "Flink",
+      "category": "Data Engineering",
+      "group": "data_pipeline_stream"
+    },
+    {
+      "skill_id": "SKILL-105",
+      "skill_name": "AI Agent",
+      "category": "AI/ML",
+      "group": "llm_rag_agent"
+    },
+    {
+      "skill_id": "SKILL-106",
+      "skill_name": "Vite",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-107",
+      "skill_name": "ELT",
+      "category": "Data Engineering",
+      "group": "data_pipeline_stream"
+    },
+    {
+      "skill_id": "SKILL-108",
+      "skill_name": "Prometheus",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-109",
+      "skill_name": "Bitbucket",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-110",
+      "skill_name": "Jira",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-111",
+      "skill_name": "Shell",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-112",
+      "skill_name": "Grafana",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-113",
+      "skill_name": "Slack",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-114",
+      "skill_name": "Snowflake",
+      "category": "Infrastructure",
+      "group": "cloud_platform"
+    },
+    {
+      "skill_id": "SKILL-115",
+      "skill_name": "Salesforce",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-116",
+      "skill_name": "Excel",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-117",
+      "skill_name": "Google Sheets",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-118",
+      "skill_name": "TypeScript",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-119",
+      "skill_name": "React",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-120",
+      "skill_name": "Next.js",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-121",
+      "skill_name": "NestJS",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-122",
+      "skill_name": "Node.js",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-123",
+      "skill_name": "REST API",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-124",
+      "skill_name": "JavaScript",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-125",
+      "skill_name": "C",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-126",
+      "skill_name": "Object Detection",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-127",
+      "skill_name": "Segmentation",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-128",
+      "skill_name": "Pose Estimation",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-129",
+      "skill_name": "ROS 2",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-130",
+      "skill_name": "ONNX",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-131",
+      "skill_name": "TensorRT",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-132",
+      "skill_name": "LightGBM",
+      "category": "Framework",
+      "group": "ml_data_lib"
+    },
+    {
+      "skill_id": "SKILL-133",
+      "skill_name": "GitHub",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-134",
+      "skill_name": "OCR",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-135",
+      "skill_name": "C#",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-136",
+      "skill_name": "DevOps",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-137",
+      "skill_name": "Spring",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-138",
+      "skill_name": "Java",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-139",
+      "skill_name": "Firebase",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-140",
+      "skill_name": "Flutter",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-141",
+      "skill_name": "Claude Code",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-142",
+      "skill_name": "Spring Boot",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-143",
+      "skill_name": "PHP",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-144",
+      "skill_name": "Pinecone",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-145",
+      "skill_name": "FAISS",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-146",
+      "skill_name": "Flask",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-147",
+      "skill_name": "PostgreSQL",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-148",
+      "skill_name": "SQLite",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-149",
+      "skill_name": "Redis",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-150",
+      "skill_name": "Milvus",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-151",
+      "skill_name": "Django",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-152",
+      "skill_name": "gRPC",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-153",
+      "skill_name": "HTML",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-154",
+      "skill_name": "Android",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-155",
+      "skill_name": "NoSQL",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-156",
+      "skill_name": "MySQL",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-157",
+      "skill_name": "ChromaDB",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-158",
+      "skill_name": "GitLab",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-159",
+      "skill_name": "MongoDB",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-160",
+      "skill_name": "Haystack",
+      "category": "AI/ML",
+      "group": "llm_rag_agent"
+    },
+    {
+      "skill_id": "SKILL-161",
+      "skill_name": "Kotlin",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-162",
+      "skill_name": "Terraform",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-163",
+      "skill_name": "Scala",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-164",
+      "skill_name": "Nginx",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-165",
+      "skill_name": "Ubuntu",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-166",
+      "skill_name": "CSS",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-167",
+      "skill_name": "RDBMS",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-168",
+      "skill_name": "Hibernate",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-169",
+      "skill_name": "JPA",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-170",
+      "skill_name": "DynamoDB",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-171",
+      "skill_name": "Rust",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-172",
+      "skill_name": "Svelte",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-173",
+      "skill_name": "MSSQL",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-174",
+      "skill_name": "ArgoCD",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-175",
+      "skill_name": "Jenkins",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-176",
+      "skill_name": ".NET",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-177",
+      "skill_name": "Express",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-178",
+      "skill_name": "Oracle",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-179",
+      "skill_name": "JAX",
+      "category": "Framework",
+      "group": "dl_framework"
+    },
+    {
+      "skill_id": "SKILL-180",
+      "skill_name": "Ajax",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-181",
+      "skill_name": "MariaDB",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-182",
+      "skill_name": "Figma",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-183",
+      "skill_name": "Bash",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-184",
+      "skill_name": "WebSocket",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-185",
+      "skill_name": "ASP.NET",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-186",
+      "skill_name": "WebGL",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-187",
+      "skill_name": "Swift",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-188",
+      "skill_name": "Vue.js",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-189",
+      "skill_name": "Zustand",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-190",
+      "skill_name": "RabbitMQ",
+      "category": "Data Engineering",
+      "group": "data_pipeline_stream"
+    },
+    {
+      "skill_id": "SKILL-191",
+      "skill_name": "MyBatis",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-192",
+      "skill_name": "Recoil",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-193",
+      "skill_name": "Redux",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-194",
+      "skill_name": "React Native",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-195",
+      "skill_name": "Notion",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-196",
+      "skill_name": "ELK Stack",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-197",
+      "skill_name": "멀티모달 분석",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-198",
+      "skill_name": "CAD 콘텐츠 모델링",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-199",
+      "skill_name": "BCI",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-200",
+      "skill_name": "GraphQL",
+      "category": "Software Engineering",
+      "group": "web_serving"
+    },
+    {
+      "skill_id": "SKILL-201",
+      "skill_name": "Tailwind CSS",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-202",
+      "skill_name": "Yarn",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-203",
+      "skill_name": "Postman",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-204",
+      "skill_name": "Ruby",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-205",
+      "skill_name": "Nuxt.js",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-206",
+      "skill_name": "VS Code",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-207",
+      "skill_name": "Visual Studio",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-208",
+      "skill_name": "Swagger",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-209",
+      "skill_name": "Three.js",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-210",
+      "skill_name": "Eclipse",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-211",
+      "skill_name": "데이터 플랫폼 구축",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-212",
+      "skill_name": "데이터 마트 설계",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-213",
+      "skill_name": "데이터 레이크 설계",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-214",
+      "skill_name": "워크플로우 자동화",
+      "category": "Technical Skills",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-215",
+      "skill_name": "Lua",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-216",
+      "skill_name": "iOS",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-217",
+      "skill_name": "Serverless",
+      "category": "Infrastructure",
+      "group": "cloud_platform"
+    },
+    {
+      "skill_id": "SKILL-218",
+      "skill_name": "React Query",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-219",
+      "skill_name": "Datadog",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-220",
+      "skill_name": "Angular",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-221",
+      "skill_name": "3D Backbone",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-222",
+      "skill_name": "Point Transformer",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-223",
+      "skill_name": "Sparse Convolution",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-224",
+      "skill_name": "3D Point Cloud Semantic/Instance Segmentation",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-225",
+      "skill_name": "Point Cloud Registration",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-226",
+      "skill_name": "LiDAR-based Lifelong SLAM",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-227",
+      "skill_name": "Self-supervised Learning",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-228",
+      "skill_name": "Unsupervised Representation Learning",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-229",
+      "skill_name": "Neural Signed Distance Fields",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-230",
+      "skill_name": "3D Object Detection",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-231",
+      "skill_name": "Point Cloud Retrieval",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-232",
+      "skill_name": "Online Map Updating",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-233",
+      "skill_name": "Map Merging",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-234",
+      "skill_name": "Domain Adaptation",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-235",
+      "skill_name": "Generalization for 3D Perception",
+      "category": "AI/ML",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-236",
+      "skill_name": "Ruby on Rails",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-237",
+      "skill_name": "GitHub Actions",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-238",
+      "skill_name": "IntelliJ",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-239",
+      "skill_name": "Firestore",
+      "category": "Data Engineering",
+      "group": "sql_db"
+    },
+    {
+      "skill_id": "SKILL-240",
+      "skill_name": "Bootstrap",
+      "category": "Framework",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-241",
+      "skill_name": "Perl",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-242",
+      "skill_name": "MediaPipe",
+      "category": "AI/ML",
+      "group": "cv_nlp"
+    },
+    {
+      "skill_id": "SKILL-243",
+      "skill_name": "pnpm",
+      "category": "Software Tools",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-244",
+      "skill_name": "Dart",
+      "category": "Programming",
+      "group": null
+    },
+    {
+      "skill_id": "SKILL-245",
+      "skill_name": "SciPy",
+      "category": "Framework",
+      "group": "ml_data_lib"
+    }
+  ],
+  "statistics": {
+    "individual_skill": 10998,
+    "recommendation_group": 17772,
+    "soft_skill": 1337,
+    "review_required": 821,
+    "unmatched_rows": 821,
+    "merged_duplicate_rows": 19
+  },
+  "final_statistics": {
+    "individual_skill": 9057,
+    "recommendation_group": 13614,
+    "soft_skill": 1337,
+    "review_required": 609,
+    "unmatched": 609
+  },
+  "group_statistics": {
+    "cloud_platform": 1544,
+    "sql_db": 2044,
+    "llm_rag_agent": 3566,
+    "cv_nlp": 1193,
+    "data_pipeline_stream": 1339,
+    "dl_framework": 1500,
+    "container_orchestration": 1066,
+    "ml_data_lib": 280,
+    "web_serving": 1082
+  },
+  "review_required_names": {
+    "Apache": 87,
+    "AI": 725,
+    "CRM 시스템": 1,
+    "전자공학": 1,
+    "컴퓨터과학": 1,
+    "뇌과학": 1,
+    "OpenAI product capabilities": 1,
+    "SDKs": 1,
+    "technical account management": 1,
+    "solutions architecture": 1,
+    "enterprise SaaS adoption": 1
+  },
+  "unmatched_names": [
+    "AI",
+    "Apache",
+    "CRM 시스템",
+    "OpenAI product capabilities",
+    "SDKs",
+    "enterprise SaaS adoption",
+    "solutions architecture",
+    "technical account management",
+    "뇌과학",
+    "전자공학",
+    "컴퓨터과학"
+  ],
+  "integrity": [
+    "ok"
+  ],
+  "foreign_key_errors": 0,
+  "gemini_api_calls": 0,
+  "review_status": "pending"
+}

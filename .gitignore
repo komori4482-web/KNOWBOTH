@@ -26,3 +26,32 @@ Thumbs.db
 
 # Data
 data/raw/
+# KnowBoth V2
+.env
+.env.*
+!.env.example
+backup/
+__pycache__/
+*.pyc
+*.tmp
+*.db-wal
+*.db-shm
+*.db-journal
+data/processed/market_analysis/
+data/processed/market_analysis_test/
+
+
+# KnowBoth V2
+.env
+.env.*
+!.env.example
+backup/
+__pycache__/
+*.pyc
+*.tmp
+*.db-wal
+*.db-shm
+*.db-journal
+data/processed/market_analysis/
+data/processed/market_analysis_test/
+

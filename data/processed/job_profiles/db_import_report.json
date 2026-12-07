@@ -1,0 +1,159 @@
+{
+  "version": "job_profiles_v1.2_candidate",
+  "imported_at": "20261207_153218_124143",
+  "database": "C:\\Users\\human\\Desktop\\미니프로젝트 V_2\\database\\knowboth_v2.db",
+  "backup": "C:\\Users\\human\\Desktop\\미니프로젝트 V_2\\database\\backups\\before_profile_import_20261207_153218_124143.db",
+  "tables_before": 37,
+  "tables_after": 50,
+  "postings_before": 2853,
+  "postings_after": 2853,
+  "skills_before": 245,
+  "skills_after": 245,
+  "imported_tables": [
+    {
+      "table": "candidate_postings",
+      "expected": 3391,
+      "actual": 3391,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_tasks",
+      "expected": 11195,
+      "actual": 11195,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_task_competency",
+      "expected": 22065,
+      "actual": 22065,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_posting_competencies",
+      "expected": 11151,
+      "actual": 11151,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_posting_skills",
+      "expected": 30909,
+      "actual": 30909,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_competency_profiles",
+      "expected": 50,
+      "actual": 50,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_soft_skill_profiles",
+      "expected": 5,
+      "actual": 5,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_skill_profiles",
+      "expected": 510,
+      "actual": 510,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_skill_group_profiles",
+      "expected": 45,
+      "actual": 45,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_career_profiles",
+      "expected": 5,
+      "actual": 5,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_career_distribution",
+      "expected": 30,
+      "actual": 30,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_recommendation_profiles",
+      "expected": 5,
+      "actual": 5,
+      "review_status": "pending"
+    },
+    {
+      "table": "candidate_job_analysis_coverage",
+      "expected": 5,
+      "actual": 5,
+      "review_status": "pending"
+    }
+  ],
+  "total_imported_rows": 79366,
+  "integrity": [
+    "ok"
+  ],
+  "foreign_key_errors": 0,
+  "review_status": "pending",
+  "gemini_api_calls": 0,
+  "existing_analysis_json_preserved": true,
+  "normalized_skill_table": "candidate_posting_skills",
+  "career_missing_rates": [
+    {
+      "job_id": "JOB-01",
+      "total": 565,
+      "valid": 296,
+      "missing": 269,
+      "missing_ratio": 0.476106,
+      "warning": 0
+    },
+    {
+      "job_id": "JOB-02",
+      "total": 837,
+      "valid": 439,
+      "missing": 398,
+      "missing_ratio": 0.475508,
+      "warning": 0
+    },
+    {
+      "job_id": "JOB-03",
+      "total": 443,
+      "valid": 240,
+      "missing": 203,
+      "missing_ratio": 0.458239,
+      "warning": 0
+    },
+    {
+      "job_id": "JOB-04",
+      "total": 581,
+      "valid": 448,
+      "missing": 133,
+      "missing_ratio": 0.228916,
+      "warning": 0
+    },
+    {
+      "job_id": "JOB-05",
+      "total": 965,
+      "valid": 467,
+      "missing": 498,
+      "missing_ratio": 0.516062,
+      "warning": 1
+    }
+  ],
+  "external_dependencies": [
+    "흥미 기준 데이터: 팀원 담당",
+    "적성 기준 데이터: 팀원 담당",
+    "가치관 기준 데이터: 팀원 담당",
+    "최종 추천 알고리즘 연동: 팀원 협업"
+  ],
+  "limitations": [
+    "규칙 기반 분석 결과로 사람 검토 전 상태",
+    "기존 확정 테이블 변경 없음",
+    "기존 분석 JSON은 분석 이력으로 보존",
+    "정규화 기술은 candidate_posting_skills 기준",
+    "기존 분석 JSON과 정규화 후보 데이터 버전 구분",
+    "하드스킬은 사용자 공통 그룹으로 재계산 필요",
+    "흥미 적성 가치관 점수 임의 생성 없음",
+    "LLM 직군 경력 결측률 50% 이상"
+  ]
+}

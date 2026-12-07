@@ -1,0 +1,4726 @@
+{
+  "timestamp": "20261207_142148",
+  "backup_path": "C:\\Users\\human\\Desktop\\미니프로젝트 V_2\\database\\backups\\before_data_fix_20261207_142148.db",
+  "posting_count_before": 2853,
+  "posting_count_after": 2853,
+  "summary": {
+    "missing_skill_recovery": 8
+  },
+  "updated_postings": [
+    {
+      "posting_id": "saramin:54025652",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "멀티모달 분석",
+        "CAD 콘텐츠 모델링",
+        "BCI",
+        "전자공학",
+        "컴퓨터과학",
+        "뇌과학"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "saramin:53564686",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "CRM 시스템",
+        "Salesforce",
+        "Excel",
+        "Google Sheets"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "saramin:54103501",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "Databricks"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "saramin:54103457",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "Databricks"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "saramin:54134071",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "Databricks",
+        "데이터 플랫폼 구축",
+        "데이터 마트 설계",
+        "데이터 레이크 설계",
+        "워크플로우 자동화"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "saramin:53623973",
+      "source": "saramin",
+      "before": "[]",
+      "after": [
+        "Object Detection",
+        "Segmentation",
+        "Pose Estimation",
+        "ROS",
+        "ROS 2",
+        "ONNX",
+        "TensorRT"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "wanted:318693",
+      "source": "wanted",
+      "before": "[]",
+      "after": [
+        "3D Backbone",
+        "Point Transformer",
+        "Sparse Convolution",
+        "3D Point Cloud Semantic/Instance Segmentation",
+        "Point Cloud Registration",
+        "LiDAR-based Lifelong SLAM",
+        "Self-supervised Learning",
+        "Unsupervised Representation Learning",
+        "Neural Signed Distance Fields",
+        "3D Object Detection",
+        "Point Cloud Retrieval",
+        "Online Map Updating",
+        "Map Merging",
+        "Domain Adaptation",
+        "Generalization for 3D Perception"
+      ],
+      "reason": "missing_skill_recovery"
+    },
+    {
+      "posting_id": "wanted:357468",
+      "source": "wanted",
+      "before": "[]",
+      "after": [
+        "OpenAI product capabilities",
+        "APIs",
+        "SDKs",
+        "technical account management",
+        "solutions architecture",
+        "enterprise SaaS adoption"
+      ],
+      "reason": "missing_skill_recovery"
+    }
+  ],
+  "skipped_postings": [
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0001",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0002",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0003",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0004",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0006",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0008",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0009",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0010",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0012",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0013",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0015",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0016",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0017",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0018",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0020",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0021",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0022",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0023",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0024",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0025",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0026",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0027",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0028",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0031",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0032",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0033",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0034",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0035",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0036",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0038",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0039",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0040",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0041",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0043",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0044",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0045",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0046",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0047",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0048",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0049",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0050",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0051",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0052",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0054",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0056",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0057",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0058",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0059",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0061",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0062",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0063",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0064",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0065",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0066",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0067",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0069",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0070",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0072",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0073",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0074",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0075",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0077",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0078",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0079",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0083",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0084",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0085",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0086",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0088",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0089",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0090",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0091",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0092",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0093",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0094",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0097",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0098",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0099",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0101",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0103",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0104",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0105",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0106",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0107",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0108",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0109",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0110",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0111",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0112",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0113",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0115",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0116",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0118",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0119",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0120",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0121",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0122",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0124",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0126",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0127",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0130",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0131",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0133",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0135",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0136",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0137",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0138",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0139",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0140",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0142",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0144",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0145",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0146",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0148",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0149",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0150",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0151",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0152",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0153",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0154",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0155",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0156",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0157",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0158",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0159",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0160",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0161",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0162",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0163",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0164",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0165",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0166",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0167",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0168",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0169",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0172",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0173",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0175",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0176",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0177",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0178",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0179",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0180",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0181",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0183",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0184",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0185",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0186",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0187",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0188",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0189",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0190",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0191",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0192",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0193",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0194",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0195",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0196",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0197",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0198",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0200",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0201",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0203",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0204",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0205",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0206",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0207",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0208",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0209",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0210",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0211",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0212",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0213",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0214",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0216",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0217",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0218",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0219",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0220",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0221",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0222",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0223",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0224",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0225",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0226",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0227",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0230",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0232",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0233",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0234",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0235",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0236",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0237",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0238",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0239",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0240",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0242",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0243",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0244",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0246",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0249",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0250",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0251",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0252",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0253",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0254",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0255",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0256",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0257",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0260",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0263",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0265",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0266",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0267",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0269",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0270",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0274",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0275",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0276",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0277",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0278",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0280",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0282",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0283",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0284",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0285",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0287",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0288",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0289",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0290",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0291",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0292",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0294",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0295",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0297",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0298",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0299",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0300",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0301",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0302",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0303",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0304",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0305",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0306",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0307",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0310",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0312",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0313",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0317",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0318",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0319",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0324",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0325",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0326",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0328",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0329",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0330",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0331",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0332",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0333",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0334",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0335",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0336",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0338",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0339",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0340",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0342",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0343",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0347",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0348",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0349",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0350",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0351",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0352",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0353",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0354",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0355",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0356",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0358",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0359",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0360",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0361",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0362",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0363",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0364",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0365",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0366",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0367",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0368",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0369",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0370",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0371",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0372",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0373",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0374",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0375",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0376",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0377",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0379",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0380",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0382",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0383",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0387",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0389",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0391",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0392",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0393",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0394",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0395",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0396",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0397",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0398",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0399",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0400",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0403",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0404",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0405",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0406",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0407",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0408",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0411",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0412",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0413",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0414",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0415",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0417",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0419",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0420",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0423",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0424",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0425",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0426",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0427",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0428",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0429",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0430",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0431",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0433",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0434",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0435",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0437",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0438",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0439",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0440",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0442",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0443",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0444",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0445",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0447",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0448",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0450",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0452",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0453",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0454",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0455",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0456",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0457",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0458",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0459",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0460",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0461",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0462",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0463",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0464",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0465",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0466",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0467",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0469",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0470",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0471",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0472",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0473",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0474",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0475",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0476",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0477",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0478",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0479",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0480",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0481",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0482",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0483",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0485",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0487",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0488",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0489",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0490",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0491",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0492",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0493",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0494",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0496",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0497",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0498",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0499",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0500",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0503",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0505",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0506",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0507",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0508",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0509",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0511",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0512",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0515",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0516",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0517",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0518",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0519",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0520",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0521",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0522",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0524",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0525",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0526",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0527",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0528",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0529",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0530",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0531",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0532",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0533",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0534",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0535",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0538",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0539",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0540",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0541",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0542",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0544",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0545",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0547",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0548",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0549",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0551",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0553",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0555",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0557",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0559",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0560",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0562",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0563",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0564",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0566",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0567",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0568",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0569",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0571",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0573",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0574",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0575",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0576",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0577",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0578",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0579",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0581",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0582",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0584",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0586",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0587",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0588",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0589",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0591",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0594",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0595",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0596",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0598",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0600",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0601",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0602",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0603",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0604",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0605",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0606",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0608",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0609",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0611",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0612",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0614",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0615",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0616",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0617",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0618",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0619",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0622",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0623",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0624",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0625",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0626",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0627",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0629",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0631",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0633",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0634",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0635",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0636",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0638",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0639",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0640",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0641",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0642",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0643",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0645",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0646",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0647",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0648",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0650",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0651",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0652",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0654",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0655",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0656",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0657",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0658",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0659",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0660",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0661",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0662",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0663",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0664",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0665",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0666",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0667",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0668",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0669",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0670",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0672",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0673",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0676",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0677",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0678",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0682",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0683",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0684",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0685",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0687",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0688",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0690",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0692",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0693",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0695",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0696",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0698",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0699",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0700",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0701",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0703",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0704",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0705",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0708",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0709",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0710",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0711",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0712",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0713",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0717",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0719",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0721",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0722",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0723",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0724",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0725",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0726",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0727",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0728",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0729",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0730",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0731",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0732",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0733",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0734",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0736",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0738",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0739",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0741",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0742",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0743",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0744",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0745",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0746",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0747",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0748",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0749",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0750",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0752",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0754",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0755",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0757",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0758",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0760",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0761",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0762",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0764",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0765",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0766",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0767",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0768",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0770",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0771",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0772",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0774",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0775",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0776",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0777",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0778",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0779",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0780",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0782",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0783",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0784",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0785",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0786",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0787",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0788",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0789",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0790",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0791",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0792",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0793",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0794",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0795",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0796",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0798",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0799",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0800",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0801",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0802",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0803",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0804",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0805",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0806",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0807",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0813",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0814",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0815",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0816",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0817",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0818",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0821",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0823",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0825",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0826",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0827",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0828",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0829",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0830",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0831",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0832",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0833",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0835",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0836",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0838",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0839",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0840",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0841",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0842",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0843",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0844",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0845",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0846",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0848",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0849",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0850",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0851",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0853",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0854",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0855",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0858",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0859",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0860",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0861",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0862",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0863",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0864",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0865",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0866",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0868",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0869",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0871",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0872",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0873",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0874",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0875",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0876",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0877",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0878",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0880",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0882",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0883",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0885",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0888",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0890",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0891",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0892",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0894",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0895",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0896",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0898",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0899",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0900",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0901",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0902",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0903",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0905",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0906",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0907",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0908",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0910",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0911",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0913",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0914",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0916",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0917",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0919",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0920",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0921",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0922",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0923",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0925",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0927",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0928",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0929",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0930",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0931",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0932",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0934",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0935",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0936",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0938",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0939",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0940",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0941",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0942",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0943",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0944",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0945",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0946",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0947",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0948",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0949",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0950",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0951",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0953",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0954",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0956",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0958",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0959",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0960",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0962",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0963",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0965",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0966",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0967",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0968",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0969",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0970",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0971",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0972",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0973",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0974",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0975",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0976",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0977",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0978",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0979",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0980",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0982",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0983",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0984",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0985",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0986",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0987",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0988",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0992",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0993",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0994",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0995",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0996",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0997",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0998",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0999",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1000",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1001",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1002",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1003",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1004",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1005",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1006",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1007",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1008",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1009",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1010",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1011",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1012",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1013",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1015",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1016",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1017",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1018",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1020",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1021",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1022",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1023",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1024",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1025",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1026",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1029",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1030",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1031",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1032",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1033",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1034",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1035",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1036",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1037",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1038",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1039",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1041",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1045",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1047",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1048",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1049",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1050",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1051",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1053",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1055",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1056",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1057",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1058",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1059",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1061",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1062",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1063",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1065",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1068",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1069",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1070",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1071",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1072",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1075",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1076",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1077",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1078",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1080",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1082",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1083",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1084",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1085",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1086",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1087",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1088",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1089",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1090",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1091",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1092",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1093",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1094",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1095",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1096",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1097",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1098",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1099",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1100",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1105",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1106",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1108",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1109",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1110",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1111",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1114",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1115",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1116",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1117",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1118",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1119",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1120",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1121",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1122",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1124",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1125",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1126",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1127",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1128",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1129",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1130",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1131",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1132",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1133",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1137",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1139",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1140",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1141",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1142",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1143",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1144",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1145",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1149",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1150",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1152",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1153",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1154",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1157",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1158",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1159",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1160",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1161",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1163",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1164",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1165",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1166",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1167",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1169",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1170",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1171",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1173",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1174",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1175",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1177",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1178",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1179",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1181",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1182",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1184",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1185",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1188",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1189",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1191",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1192",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1193",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1194",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1197",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1198",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1201",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1202",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1203",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1207",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1208",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1209",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1210",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1211",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1212",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1213",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1215",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1216",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1217",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1218",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1219",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1220",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1221",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1222",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1223",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1224",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1225",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1226",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1228",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1229",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1230",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1231",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1234",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1236",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1237",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1238",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1239",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1240",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1242",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1243",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1245",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1246",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1247",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1248",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1250",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1251",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1252",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1253",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1254",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1255",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1256",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1258",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1259",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1261",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1262",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1263",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1264",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1265",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1266",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1267",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1268",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1269",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1271",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1272",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1273",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1274",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1275",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1277",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1278",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1279",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1280",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1281",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1284",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1285",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1286",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1287",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1291",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1292",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1293",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1294",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1295",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1296",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1297",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1298",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1299",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1300",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1301",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1303",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1304",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1305",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1307",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1308",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1309",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1312",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1313",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1316",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1317",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1318",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1321",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1322",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1323",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1324",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1325",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1326",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1328",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1329",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1330",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1331",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1335",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1336",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1337",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1339",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1340",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1341",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1343",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1344",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1346",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1347",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1349",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1350",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1352",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1358",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1359",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1360",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1361",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1363",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1364",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1365",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1368",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1369",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1370",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1371",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1372",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1373",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1374",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1375",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1376",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1378",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1379",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1380",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1382",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1383",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1384",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1385",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1386",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1388",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1389",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1392",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1393",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1394",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1395",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1397",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1398",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1399",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1400",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1401",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1402",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1403",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1404",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1408",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1410",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1411",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1412",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1414",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1415",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1416",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1417",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1418",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1419",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1420",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1421",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1422",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1425",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1427",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1428",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1432",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1433",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1435",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1436",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1437",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1438",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1439",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1440",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1443",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1445",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1446",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1447",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1449",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1450",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1453",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1454",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1455",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1456",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1457",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1458",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1459",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1463",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1464",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1465",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1467",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1468",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1469",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1470",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1472",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1474",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1475",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1476",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1477",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1478",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1480",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1481",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1483",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1484",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1485",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1486",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1487",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1488",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1489",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1491",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1493",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1494",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1495",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1496",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1497",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1499",
+      "reason": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
+}

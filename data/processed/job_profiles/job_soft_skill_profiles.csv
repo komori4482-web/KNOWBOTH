@@ -1,0 +1,6 @@
+﻿job_id,job_name,problem_solving_score,systematic_score,collaboration_score,creativity_score,soft_skill_score,valid_competencies,missing_warning,review_status
+JOB-01,머신러닝 엔지니어,5.0,4.832897,3.720953,2.579515,4.033341,4,0,pending
+JOB-02,딥러닝 엔지니어,4.805211,3.960074,4.098273,2.526042,3.8474,4,0,pending
+JOB-03,데이터 사이언티스트,4.494719,3.885118,5.0,2.425791,3.951407,4,0,pending
+JOB-04,데이터 엔지니어,4.177748,5.0,4.714074,4.537223,4.607261,4,0,pending
+JOB-05,LLM 엔지니어,4.812782,4.336615,3.510149,5.0,4.414887,4,0,pending

@@ -1,0 +1,46 @@
+{
+  "version": "job_profiles_v1.2_candidate",
+  "jobs": 5,
+  "competency_profiles": 50,
+  "skill_profiles": 510,
+  "eligible_skill_profiles": 213,
+  "group_profiles": 45,
+  "available_group_profiles": 45,
+  "common_groups": [
+    "sql_db",
+    "data_pipeline_stream",
+    "cloud_platform",
+    "dl_framework",
+    "llm_rag_agent",
+    "container_orchestration",
+    "ml_data_lib",
+    "web_serving",
+    "cv_nlp"
+  ],
+  "common_group_count": 9,
+  "minimum_skill_samples": 5,
+  "minimum_job_samples": 20,
+  "importance_weights": {
+    "F": 0.5,
+    "M": 0.2,
+    "R": 0.3
+  },
+  "expert_rating_required": true,
+  "gemini_api_calls": 0,
+  "database_modified": false,
+  "review_status": "pending",
+  "limitations": [
+    "규칙 기반 분석 후보를 사용한 잠정 점수",
+    "원문 없는 공고는 공통역량 분모에서 제외",
+    "원문 보유 미검출 공고는 분모에 포함",
+    "기술 언급 횟수 및 요구 강도 결측값 유지",
+    "M 결측 시 기술 중요도 산출 제외",
+    "R 결측 시 F:M 5:2 재가중",
+    "기술 요구 수준 표본 5건 미만 제외",
+    "기술 그룹 확장 분류는 잠정 기준",
+    "하드스킬 점수는 사용자 그룹 교집합으로 재계산 필요",
+    "흥미 적성 가치관은 전문가 평가 대기",
+    "기존 경력 정규화 결과를 사용",
+    "분석 JSON 및 최종 DB 테이블 동기화 필요"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+    "model_version": "tuned_20261204_161818_409579",
+    "status": "tuned_candidate",
+    "baseline_version": "baseline_20261204_160857_218136",
+    "algorithm": "TF-IDF + Logistic Regression",
+    "sklearn_version": "1.9.1",
+    "created_at": "2026-12-04T16:24:29.604888",
+    "feature_type": "word_char_tfidf",
+    "best_params": {
+        "C": 5.0,
+        "word_ngram_range": [
+            1,
+            2
+        ],
+        "char_ngram_range": [
+            2,
+            5
+        ]
+    },
+    "classification_config": {
+        "algorithm": "TF-IDF + Logistic Regression",
+        "test_size": 0.2,
+        "random_state": 42,
+        "cv_folds": 5,
+        "stratify": true,
+        "tfidf": {
+            "ngram_range": [
+                1,
+                2
+            ],
+            "min_df": 2,
+            "sublinear_tf": true
+        },
+        "logistic_regression": {
+            "max_iter": 1000,
+            "C": 1.0,
+            "class_weight": "balanced"
+        },
+        "thresholds": {
+            "auto": 0.9,
+            "semi_auto": 0.7
+        }
+    },
+    "job_mapping": {
+        "JOB-01": "ML 엔지니어",
+        "JOB-02": "딥러닝 엔지니어",
+        "JOB-03": "데이터 사이언티스트",
+        "JOB-04": "데이터 엔지니어",
+        "JOB-05": "LLM 엔지니어"
+    },
+    "data": {
+        "total": 1221,
+        "train": 976,
+        "test": 245
+    },
+    "accuracy": 0.8734693877551021,
+    "precision_macro": 0.86390807946734,
+    "recall_macro": 0.8163357795381139,
+    "f1_macro": 0.834835545812528,
+    "cv_f1_mean": 0.8035808700661535,
+    "cv_f1_std": 0.01747175633906028,
+    "threshold_metrics": {
+        "auto_candidate": {
+            "count": 61,
+            "accuracy": 1.0,
+            "coverage": 0.24897959183673468
+        },
+        "semi_auto": {
+            "count": 97,
+            "accuracy": 0.9896907216494846,
+            "coverage": 0.39591836734693875
+        },
+        "manual_review": {
+            "count": 87,
+            "accuracy": 0.6551724137931034,
+            "coverage": 0.3551020408163265
+        }
+    },
+    "deployment_approved": false
+}
