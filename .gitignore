@@ -55,3 +55,12 @@ __pycache__/
 data/processed/market_analysis/
 data/processed/market_analysis_test/
 
+
+# Additional exclusions
+archive/
+*.bak
+venv/
+*.sqlite
+*.sqlite3
+*.db
+!database/knowboth_v2.db

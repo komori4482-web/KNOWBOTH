@@ -13,7 +13,7 @@ from datetime import datetime
 # 1. 기본 설정
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parents[1]
 DB_PATH = BASE_DIR / "database" / "knowboth_v2.db"
 
 OUTPUT_DIR = (

@@ -1,7 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path("database/knowboth_v2.db")
+DB_PATH = Path(__file__).resolve().parents[1] / "database" / "knowboth_v2.db"
 
 if not DB_PATH.exists():
     raise FileNotFoundError(DB_PATH)

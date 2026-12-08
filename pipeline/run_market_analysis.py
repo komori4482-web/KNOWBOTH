@@ -40,13 +40,13 @@ FAILED_PATH = OUTPUT_DIR / "failed_postings.json"
 VERSION = "1.0.0"
 
 # 실행 코드 버전
-RUNNER_VERSION = "1.3.0"
+RUNNER_VERSION = "1.4.0"
 BATCH_SIZE = 5
 MAX_BATCH_CHARS = 18000
 
 
 # API 요청 최소 간격
-REQUEST_INTERVAL = 6
+REQUEST_INTERVAL = 15
 
 # 최초 요청 실패 후 최대 재시도 횟수
 MAX_RETRIES = 2
@@ -441,6 +441,53 @@ def print_error(error):
 # 9. 자동 재시도 기능
 # ============================================================
 
+
+def call_with_quota_retry(func, on_attempt, *args):
+    for quota_attempt in range(3):
+        on_attempt()
+
+        try:
+            return func(*args)
+
+        except Exception as error:
+            if not is_quota_error(error):
+                raise
+
+            message = str(error).lower()
+            details = str(getattr(error, "details", "")).lower()
+            message += " " + details
+
+            daily_limit = any(
+                marker in message
+                for marker in (
+                    "perday",
+                    "per_day",
+                    "per day",
+                    "daily limit",
+                    "daily quota",
+                    "requests/day",
+                    "tokens/day"
+                )
+            )
+
+            if daily_limit:
+                print("[QUOTA] Daily limit reached.")
+                raise
+
+            if quota_attempt >= 2:
+                print("[QUOTA] Retry limit reached.")
+                raise
+
+            wait = 65 * (quota_attempt + 1)
+
+            print(
+                f"[QUOTA] HTTP 429: waiting {wait}s "
+                f"({quota_attempt + 1}/2)"
+            )
+
+            time.sleep(wait)
+
+
 def analyze_with_retry(raw_text, on_attempt):
 
     for attempt in range(MAX_RETRIES + 1):
@@ -448,9 +495,9 @@ def analyze_with_retry(raw_text, on_attempt):
         try:
 
             # 모든 요청과 재시도에 요청 간격 적용
-            on_attempt()
-
-            extracted = analyze_posting(raw_text)
+            extracted = call_with_quota_retry(
+                analyze_posting, on_attempt, raw_text
+            )
 
             validated = validate_result(extracted)
 
@@ -694,7 +741,7 @@ def run_market_analysis():
     print("API 요청 최소 간격:", REQUEST_INTERVAL, "초")
     print("최대 재시도:", MAX_RETRIES, "회")
     print("재시도 대기 시간:", RETRY_DELAY, "초")
-    print("API 한도 초과 시: 자동 중단")
+    print("API 429: retry after 65s / 130s")
     print("반복 실패 시: 실패 목록 저장 후 계속")
     print("재실행 시: 이어서 분석")
     print("실제 DB 변경: 없음")
@@ -819,9 +866,12 @@ def run_market_analysis():
                         chars += len(t)
                     if len(batch) > 1:
                         for attempt in range(MAX_RETRIES + 1):
-                            count_attempt()
                             try:
-                                outputs = analyze_postings_batch([t for _, t in batch])
+                                outputs = call_with_quota_retry(
+                                    analyze_postings_batch,
+                                    count_attempt,
+                                    [t for _, t in batch]
+                                )
                                 prefetched.update({h: (x, validate_result(x)) for (h, _), x in zip(batch, outputs)})
                                 break
                             except (BatchFormatError, json.JSONDecodeError, ValueError) as error:
