@@ -7,6 +7,11 @@ dist/
 wheels/
 *.egg-info
 
+# 환경설정 (API 키)
+.env
+.env.*
+!.env.example
+
 # Virtual Environment
 .venv/
 

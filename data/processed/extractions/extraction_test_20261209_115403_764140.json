@@ -1,0 +1,457 @@
+{
+  "dictionary_result": {
+    "hard_skills": [
+      {
+        "skill_id": "SKILL-019",
+        "skill_name": "Deployment",
+        "skill_category": "Infrastructure",
+        "skill_type": "hard",
+        "matched_terms": [
+          "배포"
+        ],
+        "evidence": [
+          "- 다른 개발자와 협업하여 모델 배포"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-022",
+        "skill_name": "Docker",
+        "skill_category": "Infrastructure",
+        "skill_type": "hard",
+        "matched_terms": [
+          "Docker"
+        ],
+        "evidence": [
+          "- Docker, AWS, Java"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-045",
+        "skill_name": "Machine Learning",
+        "skill_category": "AI/ML",
+        "skill_type": "hard",
+        "matched_terms": [
+          "머신러닝"
+        ],
+        "evidence": [
+          "- 머신러닝 모델 개발 및 성능 최적화"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-056",
+        "skill_name": "PyTorch",
+        "skill_category": "Framework",
+        "skill_type": "hard",
+        "matched_terms": [
+          "PyTorch"
+        ],
+        "evidence": [
+          "- Python, PyTorch, Scikit-learn"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-057",
+        "skill_name": "Python",
+        "skill_category": "Programming",
+        "skill_type": "hard",
+        "matched_terms": [
+          "Python"
+        ],
+        "evidence": [
+          "- Python, PyTorch, Scikit-learn"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-062",
+        "skill_name": "Scikit-learn",
+        "skill_category": "Framework",
+        "skill_type": "hard",
+        "matched_terms": [
+          "Scikit-learn"
+        ],
+        "evidence": [
+          "- Python, PyTorch, Scikit-learn"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-090",
+        "skill_name": "AWS",
+        "skill_category": "Infrastructure",
+        "skill_type": "hard",
+        "matched_terms": [
+          "AWS"
+        ],
+        "evidence": [
+          "- Docker, AWS, Java"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-138",
+        "skill_name": "Java",
+        "skill_category": "Programming",
+        "skill_type": "hard",
+        "matched_terms": [
+          "Java"
+        ],
+        "evidence": [
+          "- Docker, AWS, Java"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      }
+    ],
+    "soft_skills": [
+      {
+        "skill_id": "SKILL-014",
+        "skill_name": "Communication",
+        "skill_category": "Soft Skills",
+        "skill_type": "soft",
+        "matched_terms": [
+          "커뮤니케이션"
+        ],
+        "evidence": [
+          "- 문제 해결 능력과 커뮤니케이션 역량"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      },
+      {
+        "skill_id": "SKILL-053",
+        "skill_name": "Problem Solving",
+        "skill_category": "Soft Skills",
+        "skill_type": "soft",
+        "matched_terms": [
+          "문제 해결",
+          "문제 해결 능력"
+        ],
+        "evidence": [
+          "- 문제 해결 능력과 커뮤니케이션 역량"
+        ],
+        "dictionary_matched": true,
+        "extraction_method": "dictionary",
+        "requirement_type": "unknown",
+        "review_required": true
+      }
+    ],
+    "keywords": [
+      {
+        "keyword_id": "KW-001",
+        "keyword_name": "모델 개발",
+        "keyword_category": "competency",
+        "evidence": [
+          "- 머신러닝 모델 개발 및 성능 최적화"
+        ],
+        "extraction_method": "dictionary",
+        "review_required": true
+      },
+      {
+        "keyword_id": "KW-003",
+        "keyword_name": "문제 해결",
+        "keyword_category": "competency",
+        "evidence": [
+          "- 문제 해결 능력과 커뮤니케이션 역량"
+        ],
+        "extraction_method": "dictionary",
+        "review_required": true
+      },
+      {
+        "keyword_id": "KW-004",
+        "keyword_name": "머신러닝",
+        "keyword_category": "interest",
+        "evidence": [
+          "- 머신러닝 모델 개발 및 성능 최적화"
+        ],
+        "extraction_method": "dictionary",
+        "review_required": true
+      },
+      {
+        "keyword_id": "KW-037",
+        "keyword_name": "문제 해결",
+        "keyword_category": "aptitude",
+        "evidence": [
+          "- 문제 해결 능력과 커뮤니케이션 역량"
+        ],
+        "extraction_method": "dictionary",
+        "review_required": true
+      }
+    ],
+    "summary": {
+      "hard_skill_count": 8,
+      "soft_skill_count": 2,
+      "keyword_count": 4
+    },
+    "extractor_version": "0.1.0",
+    "llm_used": false,
+    "database_modified": false
+  },
+  "llm_skills": [
+    {
+      "skill_id": "SKILL-057",
+      "skill_name": "Python",
+      "original_skill_name": "Python",
+      "skill_type": "hard",
+      "requirement_type": "required",
+      "evidence": "- Python, PyTorch, Scikit-learn",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-056",
+      "skill_name": "PyTorch",
+      "original_skill_name": "PyTorch",
+      "skill_type": "hard",
+      "requirement_type": "required",
+      "evidence": "- Python, PyTorch, Scikit-learn",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-062",
+      "skill_name": "Scikit-learn",
+      "original_skill_name": "Scikit-learn",
+      "skill_type": "hard",
+      "requirement_type": "required",
+      "evidence": "- Python, PyTorch, Scikit-learn",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-053",
+      "skill_name": "Problem Solving",
+      "original_skill_name": "Problem Solving",
+      "skill_type": "soft",
+      "requirement_type": "required",
+      "evidence": "- 문제 해결 능력과 커뮤니케이션 역량",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-014",
+      "skill_name": "Communication",
+      "original_skill_name": "Communication",
+      "skill_type": "soft",
+      "requirement_type": "required",
+      "evidence": "- 문제 해결 능력과 커뮤니케이션 역량",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-022",
+      "skill_name": "Docker",
+      "original_skill_name": "Docker",
+      "skill_type": "hard",
+      "requirement_type": "preferred",
+      "evidence": "- Docker, AWS, Java",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-090",
+      "skill_name": "AWS",
+      "original_skill_name": "AWS",
+      "skill_type": "hard",
+      "requirement_type": "preferred",
+      "evidence": "- Docker, AWS, Java",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": "SKILL-138",
+      "skill_name": "Java",
+      "original_skill_name": "Java",
+      "skill_type": "hard",
+      "requirement_type": "preferred",
+      "evidence": "- Docker, AWS, Java",
+      "dictionary_matched": true,
+      "new_skill_candidate": false,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    },
+    {
+      "skill_id": null,
+      "skill_name": "Optuna",
+      "original_skill_name": "Optuna",
+      "skill_type": "hard",
+      "requirement_type": "preferred",
+      "evidence": "- Optuna 활용 경험",
+      "dictionary_matched": false,
+      "new_skill_candidate": true,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    }
+  ],
+  "new_skill_candidates": [
+    {
+      "skill_id": null,
+      "skill_name": "Optuna",
+      "original_skill_name": "Optuna",
+      "skill_type": "hard",
+      "requirement_type": "preferred",
+      "evidence": "- Optuna 활용 경험",
+      "dictionary_matched": false,
+      "new_skill_candidate": true,
+      "ambiguous_alias": false,
+      "extraction_method": "gemini",
+      "review_required": true
+    }
+  ],
+  "job_tasks": [
+    {
+      "task_sentence": "머신러닝 모델 개발 및 성능 최적화",
+      "action_verb": "개발 및 최적화",
+      "target_object": "머신러닝 모델",
+      "task_type": "모델 개발",
+      "evidence": "- 머신러닝 모델 개발 및 성능 최적화",
+      "competencies": [],
+      "review_required": true
+    },
+    {
+      "task_sentence": "데이터 전처리 및 특성 추출",
+      "action_verb": "전처리 및 추출",
+      "target_object": "데이터",
+      "task_type": "데이터 처리",
+      "evidence": "- 데이터 전처리 및 특성 추출",
+      "competencies": [],
+      "review_required": true
+    },
+    {
+      "task_sentence": "모델 성능 평가 및 오류 원인 분석",
+      "action_verb": "평가 및 분석",
+      "target_object": "모델 성능 및 오류 원인",
+      "task_type": "성능 평가 및 분석",
+      "evidence": "- 모델 성능 평가 및 오류 원인 분석",
+      "competencies": [
+        {
+          "competency_id": 2,
+          "competency_name": "분석적 사고",
+          "reason": "오류 원인을 분석하는 활동은 자료를 비교하고 의미 있는 관계를 파악하는 분석적 사고와 관련됩니다.",
+          "evidence": "- 모델 성능 평가 및 오류 원인 분석",
+          "connection_strength": null,
+          "mapping_method": "gemini",
+          "review_required": true
+        }
+      ],
+      "review_required": true
+    },
+    {
+      "task_sentence": "실험 결과 비교 및 모델 개선",
+      "action_verb": "비교 및 개선",
+      "target_object": "실험 결과 및 모델",
+      "task_type": "실험 및 개선",
+      "evidence": "- 실험 결과 비교 및 모델 개선",
+      "competencies": [
+        {
+          "competency_id": 7,
+          "competency_name": "실험 선호",
+          "reason": "실험 결과를 비교하는 활동은 다양한 방법을 시험하고 결과를 비교하는 성향인 실험 선호와 관련됩니다.",
+          "evidence": "- 실험 결과 비교 및 모델 개선",
+          "connection_strength": null,
+          "mapping_method": "gemini",
+          "review_required": true
+        }
+      ],
+      "review_required": true
+    },
+    {
+      "task_sentence": "다른 개발자와 협업하여 모델 배포",
+      "action_verb": "배포",
+      "target_object": "모델",
+      "task_type": "모델 배포 및 협업",
+      "evidence": "- 다른 개발자와 협업하여 모델 배포",
+      "competencies": [
+        {
+          "competency_id": 10,
+          "competency_name": "협업 선호",
+          "reason": "다른 개발자와 협업하여 수행하는 업무는 다른 사람과 협력하여 업무를 수행하는 성향인 협업 선호와 관련됩니다.",
+          "evidence": "- 다른 개발자와 협업하여 모델 배포",
+          "connection_strength": null,
+          "mapping_method": "gemini",
+          "review_required": true
+        }
+      ],
+      "review_required": true
+    }
+  ],
+  "rejected_skills": [],
+  "rejected_tasks": [],
+  "review_reasons": [
+    "신규 기술 후보 발견"
+  ],
+  "summary": {
+    "dictionary_hard_skills": 8,
+    "dictionary_soft_skills": 2,
+    "llm_skill_records": 9,
+    "new_skill_candidates": 1,
+    "job_task_count": 5,
+    "competency_count": 3,
+    "rejected_count": 0
+  },
+  "token_usage": {
+    "input_tokens": 1566,
+    "output_tokens": 1116,
+    "total_tokens": 2682
+  },
+  "llm_provider": "Google Gemini",
+  "llm_model": "gemini-3.5-flash-lite",
+  "prompt_version": "1.0.0",
+  "extractor_version": "0.1.0",
+  "review_required": true,
+  "is_confirmed": false,
+  "database_modified": false,
+  "analyzed_at": "2026-12-09T11:54:03.761346"
+}
