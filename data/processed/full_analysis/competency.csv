@@ -1,0 +1,11 @@
+﻿competency_id,competency_name,competency_category,description
+1,논리적 사고,APTITUDE,정보와 문제를 논리적인 순서로 분석하는 능력
+2,분석적 사고,APTITUDE,자료를 비교하고 의미 있는 관계를 파악하는 능력
+3,수학적 사고,APTITUDE,수학적 개념과 정량적 정보를 활용하는 능력
+4,시스템 사고,APTITUDE,전체 시스템의 구성 요소와 관계를 파악하는 능력
+5,문제 해결,APTITUDE,문제의 원인을 파악하고 해결 방법을 찾는 능력
+6,탐구성,INTEREST,새로운 지식과 기술의 원리를 탐구하는 성향
+7,실험 선호,INTEREST,다양한 방법을 시험하고 결과를 비교하는 성향
+8,창의성,INTEREST,새로운 아이디어와 해결 방법을 탐색하는 성향
+9,체계성,APTITUDE,업무를 구조화하고 단계적으로 관리하는 능력
+10,협업 선호,WORK_VALUES,다른 사람과 협력하여 업무를 수행하는 성향

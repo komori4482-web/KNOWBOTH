@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-07T15:09:40.924747",
+  "total_postings": 2853,
+  "expected_postings": 2385,
+  "count_difference": 468,
+  "total_issue_records": 5764,
+  "affected_postings": 2853,
+  "error_postings": 0,
+  "warning_postings": 840,
+  "info_postings": 2853,
+  "valid_multi_job_without_primary": 432,
+  "duplicate_content_groups": 53,
+  "duplicate_contents": 64,
+  "unique_raw_contents": 1638,
+  "severity_statistics": {
+    "INFO": 4924,
+    "WARNING": 840
+  },
+  "source_statistics": {
+    "AI Job Market 2025-2026": {
+      "total": 1151,
+      "skill_count": 7420,
+      "missing_raw_text": 1151,
+      "structured_data_available": 1151
+    },
+    "saramin": {
+      "total": 730,
+      "skill_count": 5509,
+      "multi_job": 178,
+      "valid_multi_job_without_primary": 178,
+      "has_raw_text": 730
+    },
+    "wanted": {
+      "total": 972,
+      "skill_count": 8541,
+      "multi_job": 254,
+      "valid_multi_job_without_primary": 254,
+      "has_raw_text": 972
+    }
+  },
+  "issue_statistics": {
+    "NO_TASK_EVIDENCE": 1151,
+    "EXPERIENCE_MISMATCH": 840,
+    "MISSING_YEARS_OF_EXPERIENCE": 1702,
+    "MISSING_EDUCATION_REQUIRED": 1702,
+    "MISSING_EXPERIENCE_LEVEL": 252,
+    "DUPLICATE_CONTENT": 117
+  },
+  "integrity_check": [
+    "ok"
+  ],
+  "foreign_key_error_count": 0,
+  "foreign_key_errors": [],
+  "database_modified": false,
+  "gemini_api_called": false
+}

@@ -1,0 +1,6 @@
+﻿job_id,job_name,total_postings,competency_analysis_postings,competency_unavailable_postings,skill_analysis_postings,competency_coverage,skill_coverage,competency_sample_warning,skill_sample_warning
+JOB-01,머신러닝 엔지니어,565,371,194,565,0.656637,1.0,0,0
+JOB-02,딥러닝 엔지니어,837,512,325,837,0.611708,1.0,0,0
+JOB-03,데이터 사이언티스트,443,274,169,443,0.61851,1.0,0,0
+JOB-04,데이터 엔지니어,581,497,84,581,0.855422,1.0,0,0
+JOB-05,LLM 엔지니어,965,586,379,965,0.607254,1.0,0,0

@@ -1,0 +1,140 @@
+============================================================
+기존 KnowBoth DB 구조 확인
+============================================================
+전체 테이블 수: 6개
+
+============================================================
+테이블: job_keyword_matrix
+============================================================
+데이터 수: 60건
+
+[컬럼 정보]
+컬럼: job_id | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 1
+컬럼: keyword_id | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 2
+컬럼: weight | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+
+[외래키 정보]
+keyword_id -> keywords.keyword_id
+job_id -> jobs.job_id
+
+============================================================
+테이블: job_postings
+============================================================
+데이터 수: 1151건
+
+[컬럼 정보]
+컬럼: posting_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 1
+컬럼: title | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: company | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: country | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: job_description | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: experience_level | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_min | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_max | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: currency | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_period | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: posted_date | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: job_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: sub_field | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: skills | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: source | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: is_synthetic | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: job_title | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: job_category | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: years_of_experience | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: education_required | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: annual_salary_usd | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_min_usd | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_max_usd | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: city | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: remote_work | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: company_size | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: industry | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: required_skills | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: ai_salary_premium_pct | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: demand_score | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: demand_growth_yoy_pct | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: benefits_score_10 | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: posting_year | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: posting_month | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: is_senior | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: is_remote_friendly | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: is_llm_role | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: salary_tier | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: knowboth_job_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: knowboth_job_name | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: classification_status | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: classification_reason | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+
+[외래키 정보]
+job_id -> jobs.job_id
+
+============================================================
+테이블: job_skill_matrix
+============================================================
+데이터 수: 165건
+
+[컬럼 정보]
+컬럼: job_id | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 1
+컬럼: skill_id | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 2
+컬럼: demand_count | 자료형: INTEGER | NOT NULL: 0 | 기본값: 0 | PK: 0
+컬럼: demand_ratio | 자료형: REAL | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: importance_level | 자료형: INTEGER | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: data_period | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 3
+
+[외래키 정보]
+skill_id -> skills.skill_id
+job_id -> jobs.job_id
+
+============================================================
+테이블: jobs
+============================================================
+데이터 수: 5건
+
+[컬럼 정보]
+컬럼: job_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 1
+컬럼: job_name | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: job_description | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: main_tasks | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: sub_field | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: core_skills | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+
+[외래키 정보]
+외래키 없음
+
+============================================================
+테이블: keywords
+============================================================
+데이터 수: 47건
+
+[컬럼 정보]
+컬럼: keyword_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 1
+컬럼: keyword_name | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: keyword_category | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: description | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+
+[외래키 정보]
+외래키 없음
+
+============================================================
+테이블: skills
+============================================================
+데이터 수: 83건
+
+[컬럼 정보]
+컬럼: skill_id | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 1
+컬럼: skill_name | 자료형: TEXT | NOT NULL: 1 | 기본값: None | PK: 0
+컬럼: skill_category | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: aliases | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+컬럼: source | 자료형: TEXT | NOT NULL: 0 | 기본값: None | PK: 0
+
+[외래키 정보]
+외래키 없음
+
+[DB 무결성 검사]
+[('ok',)]
+
+[외래키 위반 검사]
+[]
+
+DB 구조 확인 완료

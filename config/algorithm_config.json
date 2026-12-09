@@ -1,0 +1,78 @@
+{
+    "version": "0.1.0",
+    "status": "provisional",
+    "classification": {
+        "algorithm": "TF-IDF + Logistic Regression",
+        "test_size": 0.2,
+        "random_state": 42,
+        "cv_folds": 5,
+        "stratify": true,
+        "tfidf": {
+            "ngram_range": [1, 2],
+            "min_df": 2,
+            "sublinear_tf": true
+        },
+        "logistic_regression": {
+            "max_iter": 1000,
+            "C": 1.0,
+            "class_weight": "balanced"
+        },
+        "thresholds": {
+            "auto": 0.9,
+            "semi_auto": 0.7
+        }
+    },
+    "assessment": {
+        "min_score": 1,
+        "max_score": 5,
+        "aggregation": "mean",
+        "reverse_scoring": false,
+        "require_complete_responses": true
+    },
+    "competency": {
+        "connection_strength_min": 0.0,
+        "connection_strength_max": 1.0,
+        "demand_ratio_unit": "fraction",
+        "mapping_version": "0.1.0"
+    },
+    "recommendation": {
+        "algorithm": "weighted_cosine_similarity",
+        "top_k": 3,
+        "normalize_scores": true
+    },
+    "initial_domain_weights": {
+        "JOB-01": {
+            "interest": 0.30,
+            "aptitude": 0.45,
+            "work_values": 0.25
+        },
+        "JOB-02": {
+            "interest": 0.30,
+            "aptitude": 0.45,
+            "work_values": 0.25
+        },
+        "JOB-03": {
+            "interest": 0.35,
+            "aptitude": 0.40,
+            "work_values": 0.25
+        },
+        "JOB-04": {
+            "interest": 0.25,
+            "aptitude": 0.40,
+            "work_values": 0.35
+        },
+        "JOB-05": {
+            "interest": 0.35,
+            "aptitude": 0.40,
+            "work_values": 0.25
+        }
+    },
+    "session": {
+        "login_required": false,
+        "delete_on_session_end": true,
+        "inactivity_timeout": null
+    },
+    "report": {
+        "format": "PDF"
+    }
+}

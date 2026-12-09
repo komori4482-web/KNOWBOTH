@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-12-07T15:04:03.036002",
+  "total_before": 2853,
+  "total_after": 2853,
+  "statistics": {
+    "total": 2853,
+    "missing_raw_text": 1151,
+    "raw_text_available": 1702,
+    "cleaned": 1702,
+    "original_characters": 2347625,
+    "cleaned_characters": 2340708,
+    "unchanged_text": 1226,
+    "normalized_text": 476
+  },
+  "source_statistics": {
+    "AI Job Market 2025-2026": {
+      "total": 1151,
+      "missing_raw_text": 1151
+    },
+    "saramin": {
+      "total": 730,
+      "raw_text_available": 730,
+      "cleaned": 730
+    },
+    "wanted": {
+      "total": 972,
+      "raw_text_available": 972,
+      "cleaned": 972
+    }
+  },
+  "clean_text_available": 1702,
+  "remaining_uncleaned": 0,
+  "raw_text_modified": 0,
+  "integrity": [
+    "ok"
+  ],
+  "foreign_key_errors": 0,
+  "samples": [
+    {
+      "posting_id": "saramin:52954180",
+      "source": "saramin",
+      "original_length": 1194,
+      "cleaned_length": 1194,
+      "original_sample": "Machine Learning Engineer (Search) (경력) 모집분야 Machine Learning Engineer (Search) (경력) 📋 주요업무 • Semantic Search 기술 설계 및 개발 (RAG, Embedding, Reranker) • 쇼핑, 로컬 등 버티컬 서비스에 특화된 전용 검색 모델 및 랭킹 알고리즘 개발 • 실시간 검색을 위한 모델 경량화 (Quantization, Distillation) • 실시간 대규모 트래픽 처리를 위한 Inference Optimization 및 서빙 파이프라인 구축 • 신뢰성 있는 AI 검색 서비스를 위한 성능 평가 방법론 연구 및 개발 • 검색 품질 향상을 위한 데이터 정제 기술 연구 및 개발 • 대용량 검색 데이터(쿼리, 문서, 사용자 로그) 분석 • 온/오프라인 실험 설계 및 A/B 테스트를 통한 검색 시스템의 점진적 개선과 서비스 적용 • 최신 정보 검색(IR) 및 자연어 처리(NLP) 관련 논문 리서치와 핵",
+      "cleaned_sample": "Machine Learning Engineer (Search) (경력) 모집분야 Machine Learning Engineer (Search) (경력) 📋 주요업무 • Semantic Search 기술 설계 및 개발 (RAG, Embedding, Reranker) • 쇼핑, 로컬 등 버티컬 서비스에 특화된 전용 검색 모델 및 랭킹 알고리즘 개발 • 실시간 검색을 위한 모델 경량화 (Quantization, Distillation) • 실시간 대규모 트래픽 처리를 위한 Inference Optimization 및 서빙 파이프라인 구축 • 신뢰성 있는 AI 검색 서비스를 위한 성능 평가 방법론 연구 및 개발 • 검색 품질 향상을 위한 데이터 정제 기술 연구 및 개발 • 대용량 검색 데이터(쿼리, 문서, 사용자 로그) 분석 • 온/오프라인 실험 설계 및 A/B 테스트를 통한 검색 시스템의 점진적 개선과 서비스 적용 • 최신 정보 검색(IR) 및 자연어 처리(NLP) 관련 논문 리서치와 핵"
+    },
+    {
+      "posting_id": "saramin:52963522",
+      "source": "saramin",
+      "original_length": 781,
+      "cleaned_length": 781,
+      "original_sample": "Data Engineer 모집분야 Data Engineer 📋 주요업무 -OLAP(Online Analytical Processing) 기반 데이터 파이프라인을 개발하고 운영해요. -대규모 데이터 분석 및 실시간/배치 데이터 파이프라인의 안정적 운영을 위한 시스템을 설계하고 최적화 해요. -토스플레이스에서 발생하는 다양한 형태의 데이터를 적재하는 배치 및 스트리밍 파이프라인을 개발하고 운영해요. -서비스 요구사항을 반영하여 데이터 모델과 처리 로직을 지속적으로 개선해요. 📋 자격요건 -Kubernetes(K8s) 기반 환경에서의 서비스 운영 경험이 있으신 분과 함께하고 싶어요. -Kafka 및 Kafka Connect 기반 데이터 스트리밍 파이프라인 설계/운영 경험이 있으신 분을 찾고 있어요. -Apache Spark(Batch/Structured Streaming) 활용한 대용량 데이터 처리 경험이 필요해요. 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지",
+      "cleaned_sample": "Data Engineer 모집분야 Data Engineer 📋 주요업무 -OLAP(Online Analytical Processing) 기반 데이터 파이프라인을 개발하고 운영해요. -대규모 데이터 분석 및 실시간/배치 데이터 파이프라인의 안정적 운영을 위한 시스템을 설계하고 최적화 해요. -토스플레이스에서 발생하는 다양한 형태의 데이터를 적재하는 배치 및 스트리밍 파이프라인을 개발하고 운영해요. -서비스 요구사항을 반영하여 데이터 모델과 처리 로직을 지속적으로 개선해요. 📋 자격요건 -Kubernetes(K8s) 기반 환경에서의 서비스 운영 경험이 있으신 분과 함께하고 싶어요. -Kafka 및 Kafka Connect 기반 데이터 스트리밍 파이프라인 설계/운영 경험이 있으신 분을 찾고 있어요. -Apache Spark(Batch/Structured Streaming) 활용한 대용량 데이터 처리 경험이 필요해요. 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지"
+    },
+    {
+      "posting_id": "saramin:53078333",
+      "source": "saramin",
+      "original_length": 1016,
+      "cleaned_length": 1016,
+      "original_sample": "[플랫폼본부] 데이터 분석가 모집분야 [플랫폼본부] 데이터 분석가 📋 주요업무 - 플랫폼 및 게임 서비스 관련 데이터 수집, 정제, 분석 - 넥슨의 내/외부 데이터를 활용한 개인화 데이터 생성 및 관리 - 유저의 게임 플레이에 도움을 주는 개인화 항목 발굴 - 효과 측정을 위한 실험 설계와 이를 통한 서비스 개선 - 유저 맞춤형 데이터가 라이브 환경에서 잘 동작하기 위한 데이터 구조 및 노출 방식 최적화 R&D - 사용자 행동 분석을 통한 인사이트 도출 및 개선 방안 제시 - 주요 지표(KPI) 설계, 모니터링, 대시보드 구축 - A/B 테스트 및 실험 설계, 효과 측정 및 통계적 분석 - 예측 모델링, 세그멘테이션, 추천 알고리즘 개발 지원 - 데이터 파이프라인 설계 및 자동화 - 비즈니스 의사결정을 위한 애드혹 분석 및 리포트 작성 - 유관 부서(기획, 개발, 마케팅 등)와 협업을 통한 데이터 기반 의사결정 지원 📋 자격요건 - 데이터 분석 관련 경력 3년 이상이신 분 - SQL",
+      "cleaned_sample": "[플랫폼본부] 데이터 분석가 모집분야 [플랫폼본부] 데이터 분석가 📋 주요업무 - 플랫폼 및 게임 서비스 관련 데이터 수집, 정제, 분석 - 넥슨의 내/외부 데이터를 활용한 개인화 데이터 생성 및 관리 - 유저의 게임 플레이에 도움을 주는 개인화 항목 발굴 - 효과 측정을 위한 실험 설계와 이를 통한 서비스 개선 - 유저 맞춤형 데이터가 라이브 환경에서 잘 동작하기 위한 데이터 구조 및 노출 방식 최적화 R&D - 사용자 행동 분석을 통한 인사이트 도출 및 개선 방안 제시 - 주요 지표(KPI) 설계, 모니터링, 대시보드 구축 - A/B 테스트 및 실험 설계, 효과 측정 및 통계적 분석 - 예측 모델링, 세그멘테이션, 추천 알고리즘 개발 지원 - 데이터 파이프라인 설계 및 자동화 - 비즈니스 의사결정을 위한 애드혹 분석 및 리포트 작성 - 유관 부서(기획, 개발, 마케팅 등)와 협업을 통한 데이터 기반 의사결정 지원 📋 자격요건 - 데이터 분석 관련 경력 3년 이상이신 분 - SQL"
+    },
+    {
+      "posting_id": "saramin:53078483",
+      "source": "saramin",
+      "original_length": 659,
+      "cleaned_length": 659,
+      "original_sample": "[플랫폼본부] 데이터 엔지니어 모집분야 [플랫폼본부] 데이터 엔지니어 📋 주요업무 - 넥슨의 내/외부 데이터를 활용한 개인화 데이터 생성 및 관리 - 유저의 게임 플레이에 도움을 주는 개인화 항목 발굴 - 효과 측정을 위한 실험 설계와 이를 통한 서비스 개선 - 유저 맞춤형 데이터가 라이브 환경에서 잘 동작하기 위한 데이터 구조 및 노출 방식 최적화 R&D 📋 자격요건 - 데이터 엔지니어 관련 경력 3년 이상이신 분 - SQL, Python 등의 언어를 활용하여 데이터 가공, 분석 및 모델링 수행 역량을 보유하신 분 - 대규모 데이터 처리 및 분석 역량을 보유하신 분 - 데이터 배치 파이프라인에 대한 기본적인 이해도가 높으신 분 🏠 근무조건 • 고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 경기 성남시 분당구 판교 🚀 채용절차 접수기간 : 2026년 05월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서",
+      "cleaned_sample": "[플랫폼본부] 데이터 엔지니어 모집분야 [플랫폼본부] 데이터 엔지니어 📋 주요업무 - 넥슨의 내/외부 데이터를 활용한 개인화 데이터 생성 및 관리 - 유저의 게임 플레이에 도움을 주는 개인화 항목 발굴 - 효과 측정을 위한 실험 설계와 이를 통한 서비스 개선 - 유저 맞춤형 데이터가 라이브 환경에서 잘 동작하기 위한 데이터 구조 및 노출 방식 최적화 R&D 📋 자격요건 - 데이터 엔지니어 관련 경력 3년 이상이신 분 - SQL, Python 등의 언어를 활용하여 데이터 가공, 분석 및 모델링 수행 역량을 보유하신 분 - 대규모 데이터 처리 및 분석 역량을 보유하신 분 - 데이터 배치 파이프라인에 대한 기본적인 이해도가 높으신 분 🏠 근무조건 • 고용형태 : 정규직 (수습 3개월) • 급여 : 면접 후 결정 • 근무지 : 경기 성남시 분당구 판교 🚀 채용절차 접수기간 : 2026년 05월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서"
+    },
+    {
+      "posting_id": "saramin:53195665",
+      "source": "saramin",
+      "original_length": 574,
+      "cleaned_length": 574,
+      "original_sample": "Protein Design Research Engineer Internship 모집분야 Protein Design Research Engineer Internship 📋 주요업무 - Protein Structure 예측 및 생성 모델 개발 - Protein 서열 설계 모델 개발 - Protein 결합친화도 예측 모델 개발 📋 자격요건 - PyTorch, Keras, Tensorflow 등 최신 Machine Learning 개발 환경에 숙련된 활용 능력 🏠 근무조건 • 고용형태 : 인턴직 • 급여 : 면접 후 결정 • 근무지 : 서울시 강서구 마곡동 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서 접수방법 : 홈페이지 지원 전형절차 : 서류전형 → LG Way Fit Test & 코딩테스트 → 기술 인터뷰(온라인) → 최종 합격 🛎️ 유의사항 • 사람인에서 수집한 공고입니다. 정보 수정이 필",
+      "cleaned_sample": "Protein Design Research Engineer Internship 모집분야 Protein Design Research Engineer Internship 📋 주요업무 - Protein Structure 예측 및 생성 모델 개발 - Protein 서열 설계 모델 개발 - Protein 결합친화도 예측 모델 개발 📋 자격요건 - PyTorch, Keras, Tensorflow 등 최신 Machine Learning 개발 환경에 숙련된 활용 능력 🏠 근무조건 • 고용형태 : 인턴직 • 급여 : 면접 후 결정 • 근무지 : 서울시 강서구 마곡동 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서 접수방법 : 홈페이지 지원 전형절차 : 서류전형 → LG Way Fit Test & 코딩테스트 → 기술 인터뷰(온라인) → 최종 합격 🛎️ 유의사항 • 사람인에서 수집한 공고입니다. 정보 수정이 필"
+    },
+    {
+      "posting_id": "saramin:53380788",
+      "source": "saramin",
+      "original_length": 661,
+      "cleaned_length": 661,
+      "original_sample": "[AI팀] 인턴 채용 모집분야 [AI팀] 인턴 채용 📋 주요업무 - 리포트 테마 에이전트 개발 📋 자격요건 - 학사 이상 - 경력 : 무관 - Python 및 데이터 분석 라이브러리(Pandas, NumPy 등) 활용 능력이 가능하신 분 - LangChain, LangGraph에 대한 기본 이해 및 활용 경험이 있으신 분 - 자연어 처리 및 머신러닝에 대한 기본 지식이 있으신 분 - OpenAI API, Claude API 등 LLM 서비스 API 사용 경험이 있으신 분 - Vector Database 구축 및 검색 활용 경험이 있으신 분 - 협업과 지식 공유를 즐기시는 분 🏠 근무조건 • 고용형태 : 정규직 , 인턴직 (정규직 전환가능) • 급여 : 면접 후 결정 • 근무지 : 서울 강서구 마곡중앙2로 61, 4,5,6,7,8층 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서 접수방법 : ",
+      "cleaned_sample": "[AI팀] 인턴 채용 모집분야 [AI팀] 인턴 채용 📋 주요업무 - 리포트 테마 에이전트 개발 📋 자격요건 - 학사 이상 - 경력 : 무관 - Python 및 데이터 분석 라이브러리(Pandas, NumPy 등) 활용 능력이 가능하신 분 - LangChain, LangGraph에 대한 기본 이해 및 활용 경험이 있으신 분 - 자연어 처리 및 머신러닝에 대한 기본 지식이 있으신 분 - OpenAI API, Claude API 등 LLM 서비스 API 사용 경험이 있으신 분 - Vector Database 구축 및 검색 활용 경험이 있으신 분 - 협업과 지식 공유를 즐기시는 분 🏠 근무조건 • 고용형태 : 정규직 , 인턴직 (정규직 전환가능) • 급여 : 면접 후 결정 • 근무지 : 서울 강서구 마곡중앙2로 61, 4,5,6,7,8층 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용 시 마감 제출서류 : 이력서, 자기소개서 접수방법 : "
+    },
+    {
+      "posting_id": "saramin:53396160",
+      "source": "saramin",
+      "original_length": 785,
+      "cleaned_length": 785,
+      "original_sample": "ML Engineer(LLM) 모집분야 ML Engineer(LLM) 📋 주요업무 -LLM 서빙 프레임워크 등을 활용하여 GPU 환경에서 모델을 직접 운영하고 최적화해요. -LLM 게이트웨이 서버, 워크플로우, Vector Database 등 LLMOps 플랫폼을 구축하고 운영해요. -다양한 LLM 기술들을 활용해 LLM 어플리케이션을 개발해요. 📋 자격요건 -대규모 트래픽 환경에서 vLLM, SGLang, TensorRT LLM 등의 서빙 프레임워크를 활용하여 모델을 직접 서빙해 본 경험이 있으면 좋아요. -LLMOps 플랫폼을 구축하고 운영해 본 경험이 있으면 좋아요. -LLM 기술을 활용해 LLM 어플리케이션 개발을 해 본 경험이 있으면 좋아요. -LLM 파인 튜닝, 최적화 경험이 있으면 좋아요. -최신 LLM 기술에 관심을 가지고 있고 새로운 기술에 두려움이 없는 분을 찾고있어요. 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지 : 서울 강남구 테헤란",
+      "cleaned_sample": "ML Engineer(LLM) 모집분야 ML Engineer(LLM) 📋 주요업무 -LLM 서빙 프레임워크 등을 활용하여 GPU 환경에서 모델을 직접 운영하고 최적화해요. -LLM 게이트웨이 서버, 워크플로우, Vector Database 등 LLMOps 플랫폼을 구축하고 운영해요. -다양한 LLM 기술들을 활용해 LLM 어플리케이션을 개발해요. 📋 자격요건 -대규모 트래픽 환경에서 vLLM, SGLang, TensorRT LLM 등의 서빙 프레임워크를 활용하여 모델을 직접 서빙해 본 경험이 있으면 좋아요. -LLMOps 플랫폼을 구축하고 운영해 본 경험이 있으면 좋아요. -LLM 기술을 활용해 LLM 어플리케이션 개발을 해 본 경험이 있으면 좋아요. -LLM 파인 튜닝, 최적화 경험이 있으면 좋아요. -최신 LLM 기술에 관심을 가지고 있고 새로운 기술에 두려움이 없는 분을 찾고있어요. 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지 : 서울 강남구 테헤란"
+    },
+    {
+      "posting_id": "saramin:53419883",
+      "source": "saramin",
+      "original_length": 920,
+      "cleaned_length": 920,
+      "original_sample": "ML Engineer(MLOps) 모집분야 ML Engineer(MLOps) 📋 주요업무 -ML 챕터 내 공통 기술을 개발해요. -MLFlow, Airflow, Jupyterhub, Kubeflow 등 사내 머신러닝 플랫폼을 구축하고 운영해요. -ScyllaDB 클러스터를 운영하고 Feature Store 서비스를 개발해요. -Triton Inference Server 기반의 모델 서빙 환경을 개발해요. -사내 LLM 플랫폼을 구축하고 운영해요. 📋 자격요건 -Kubernetes 위에서 서비스를 개발, 배포하고 운영해본 분이 필요해요. -머신러닝에 대한 지식과 최신 동향에 대해 관심이 많으시면 좋아요. -대규모 트래픽 처리 경험이 있으면 좋아요. -GPU를 사용하는 프레임워크를 이용해 개발, 성능 개선을 한 경험이 있으면 좋아요. -Apache Cassandra, ScyllaDB 등 분산 데이터베이스를 운영한 경험이 있으면 좋아요. -LLM 서빙이나 LLMOps 플랫폼을 구축하고 운",
+      "cleaned_sample": "ML Engineer(MLOps) 모집분야 ML Engineer(MLOps) 📋 주요업무 -ML 챕터 내 공통 기술을 개발해요. -MLFlow, Airflow, Jupyterhub, Kubeflow 등 사내 머신러닝 플랫폼을 구축하고 운영해요. -ScyllaDB 클러스터를 운영하고 Feature Store 서비스를 개발해요. -Triton Inference Server 기반의 모델 서빙 환경을 개발해요. -사내 LLM 플랫폼을 구축하고 운영해요. 📋 자격요건 -Kubernetes 위에서 서비스를 개발, 배포하고 운영해본 분이 필요해요. -머신러닝에 대한 지식과 최신 동향에 대해 관심이 많으시면 좋아요. -대규모 트래픽 처리 경험이 있으면 좋아요. -GPU를 사용하는 프레임워크를 이용해 개발, 성능 개선을 한 경험이 있으면 좋아요. -Apache Cassandra, ScyllaDB 등 분산 데이터베이스를 운영한 경험이 있으면 좋아요. -LLM 서빙이나 LLMOps 플랫폼을 구축하고 운"
+    },
+    {
+      "posting_id": "saramin:53419889",
+      "source": "saramin",
+      "original_length": 1298,
+      "cleaned_length": 1298,
+      "original_sample": "ML Engineer(Product) 모집분야 ML Engineer(Product) 📋 주요업무 -최신 AI 기술을 포함한 Vision, LLM 등의 모델을 비롯해 범용적인 ML 모델이 안정적이고 확장성 있게 작동할 수 있도록 서빙 시스템을 설계하고 개발해요. -ML 모델의 특성을 고려한 최적의 서빙 아키텍처를 설계하고, 이에 특화된 기술 스택을 활용해 빠르고 효율적인 시스템을 구현해요. -견고한 서버 아키텍처를 기반으로 대규모 트래픽을 안정적으로 받을 수 있는 개별 서비스를 개발해요. -배치 혹은 실시간 서빙 파이프라인을 설계하고, 대규모 데이터를 다루는 ML 서빙을 안정적으로 운영해요. -무거운 연산을 필요로 하는 AI 모델을 안정적인 응답 속도 및 처리량으로 서빙할 수 있는 서버를 개발해요. 📋 자격요건 -ML 모델을 실제 서비스 환경에 배포하고, 성능 최적화를 위해 튜닝 및 경량화를 성공적으로 수행해 본 경험이 필요해요. -높은 SLA 요구사항을 만족시키는 대규모 ML 서비스",
+      "cleaned_sample": "ML Engineer(Product) 모집분야 ML Engineer(Product) 📋 주요업무 -최신 AI 기술을 포함한 Vision, LLM 등의 모델을 비롯해 범용적인 ML 모델이 안정적이고 확장성 있게 작동할 수 있도록 서빙 시스템을 설계하고 개발해요. -ML 모델의 특성을 고려한 최적의 서빙 아키텍처를 설계하고, 이에 특화된 기술 스택을 활용해 빠르고 효율적인 시스템을 구현해요. -견고한 서버 아키텍처를 기반으로 대규모 트래픽을 안정적으로 받을 수 있는 개별 서비스를 개발해요. -배치 혹은 실시간 서빙 파이프라인을 설계하고, 대규모 데이터를 다루는 ML 서빙을 안정적으로 운영해요. -무거운 연산을 필요로 하는 AI 모델을 안정적인 응답 속도 및 처리량으로 서빙할 수 있는 서버를 개발해요. 📋 자격요건 -ML 모델을 실제 서비스 환경에 배포하고, 성능 최적화를 위해 튜닝 및 경량화를 성공적으로 수행해 본 경험이 필요해요. -높은 SLA 요구사항을 만족시키는 대규모 ML 서비스"
+    },
+    {
+      "posting_id": "saramin:53455433",
+      "source": "saramin",
+      "original_length": 796,
+      "cleaned_length": 796,
+      "original_sample": "[Tech] AI Engineer - AI Agent 엔지니어 모집분야 [Tech] AI Engineer - AI Agent 엔지니어 📋 주요업무 • AI Agent/Agentic AI 아키텍처 설계 및 Orchestration 구현 • MCP 기반 채널 연동 아키텍처 설계 및 구현 • AI API 및 마이크로서비스 개발, 성능 튜닝 • AI 에이전트를 활용한 업무 자동화 및 효율화 솔루션 개발 및 적용 📋 자격요건 • 경력 5년 이상 • 유관주제 실무 경험 • AI Agent 아키텍처 설계 및 Orchestration 구현 역량 • 다양한 Agentic AI 라이브러리, 서비스, 플랫폼에 대한 경험 • AI Agent 도구, 리소스 및 시스템 연계 역량 • MLOps 파이프라인과 서비스 연계 경험 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지 : 서울/경기 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용",
+      "cleaned_sample": "[Tech] AI Engineer - AI Agent 엔지니어 모집분야 [Tech] AI Engineer - AI Agent 엔지니어 📋 주요업무 • AI Agent/Agentic AI 아키텍처 설계 및 Orchestration 구현 • MCP 기반 채널 연동 아키텍처 설계 및 구현 • AI API 및 마이크로서비스 개발, 성능 튜닝 • AI 에이전트를 활용한 업무 자동화 및 효율화 솔루션 개발 및 적용 📋 자격요건 • 경력 5년 이상 • 유관주제 실무 경험 • AI Agent 아키텍처 설계 및 Orchestration 구현 역량 • 다양한 Agentic AI 라이브러리, 서비스, 플랫폼에 대한 경험 • AI Agent 도구, 리소스 및 시스템 연계 역량 • MLOps 파이프라인과 서비스 연계 경험 🏠 근무조건 • 고용형태 : 정규직 • 급여 : 면접 후 결정 • 근무지 : 서울/경기 🚀 채용절차 접수기간 : 2026년 06월 01일 ~ 2026년 06월 15일 23시 59분, 채용"
+    }
+  ],
+  "backup_path": "C:\\Users\\human\\Desktop\\미니프로젝트 V_2\\database\\backups\\before_text_cleaning_20261207_150401_673451.db",
+  "posting_deleted": false,
+  "gemini_api_called": false
+}

@@ -1,0 +1,6 @@
+﻿job_id,job_name,total_postings,valid_career_count,missing_career_count,missing_ratio,career_score,missing_warning,review_status
+JOB-01,머신러닝 엔지니어,565,296,269,0.476106,1.0,0,pending
+JOB-02,딥러닝 엔지니어,837,439,398,0.475508,1.0,0,pending
+JOB-03,데이터 사이언티스트,443,240,203,0.458239,1.5,0,pending
+JOB-04,데이터 엔지니어,581,448,133,0.228916,1.0,0,pending
+JOB-05,LLM 엔지니어,965,467,498,0.516062,1.0,1,pending

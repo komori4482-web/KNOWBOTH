@@ -1,0 +1,1145 @@
+{
+  "timestamp": "20261207_142710_155239",
+  "backup_path": "C:\\Users\\human\\Desktop\\미니프로젝트 V_2\\database\\backups\\before_data_fix_20261207_142710_155239.db",
+  "posting_count_before": 2853,
+  "posting_count_after": 2853,
+  "summary": {
+    "duplicate_skill_cleanup": 73,
+    "removed_skill_entries": 74
+  },
+  "source_statistics": {
+    "AI Job Market 2025-2026": {
+      "total": 1151,
+      "unchanged": 1078,
+      "duplicate_skill_cleanup": 73,
+      "removed_skill_entries": 74
+    },
+    "saramin": {
+      "total": 730,
+      "unchanged": 730
+    },
+    "wanted": {
+      "total": 972,
+      "unchanged": 972
+    }
+  },
+  "updated_postings": [
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0004",
+      "source": "AI Job Market 2025-2026",
+      "before": "Feature Stores|Spark|ETL|Airflow|dbt|SQL|Python|Statistics|SQL|Communication",
+      "after": [
+        "Feature Stores",
+        "Spark",
+        "ETL",
+        "Airflow",
+        "dbt",
+        "SQL",
+        "Python",
+        "Statistics",
+        "Communication"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0023",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Communication|Python|Data Visualization|Business Analysis|Leadership|Research|SQL",
+      "after": [
+        "SQL",
+        "Communication",
+        "Python",
+        "Data Visualization",
+        "Business Analysis",
+        "Leadership",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0032",
+      "source": "AI Job Market 2025-2026",
+      "before": "Networking|Kubernetes|CUDA|Distributed Systems|Storage|Cloud|Leadership|Statistics|Cloud",
+      "after": [
+        "Networking",
+        "Kubernetes",
+        "CUDA",
+        "Distributed Systems",
+        "Storage",
+        "Cloud",
+        "Leadership",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0057",
+      "source": "AI Job Market 2025-2026",
+      "before": "Feature Stores|Python|Airflow|SQL|dbt|SQL|Agile",
+      "after": [
+        "Feature Stores",
+        "Python",
+        "Airflow",
+        "SQL",
+        "dbt",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0088",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML|Leadership|Enterprise Architecture|System Design|Python|Leadership|Cloud|SQL",
+      "after": [
+        "ML",
+        "Leadership",
+        "Enterprise Architecture",
+        "System Design",
+        "Python",
+        "Cloud",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0151",
+      "source": "AI Job Market 2025-2026",
+      "before": "PyTorch|SQL|TensorFlow|SQL|Communication|Cloud",
+      "after": [
+        "PyTorch",
+        "SQL",
+        "TensorFlow",
+        "Communication",
+        "Cloud"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0155",
+      "source": "AI Job Market 2025-2026",
+      "before": "Spark|Feature Stores|Python|SQL|Git|SQL",
+      "after": [
+        "Spark",
+        "Feature Stores",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0164",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML|Advanced Statistics|Leadership|Causal Inference|Leadership|Statistics",
+      "after": [
+        "ML",
+        "Advanced Statistics",
+        "Leadership",
+        "Causal Inference",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0168",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Python|Scikit-learn|Data Visualization|Statistics|Statistics|Agile",
+      "after": [
+        "SQL",
+        "Python",
+        "Scikit-learn",
+        "Data Visualization",
+        "Statistics",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0191",
+      "source": "AI Job Market 2025-2026",
+      "before": "Deep Learning|Leadership|Causal Inference|Python|Advanced Statistics|ML|Leadership",
+      "after": [
+        "Deep Learning",
+        "Leadership",
+        "Causal Inference",
+        "Python",
+        "Advanced Statistics",
+        "ML"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0276",
+      "source": "AI Job Market 2025-2026",
+      "before": "Leadership|System Design|ML|Python|Enterprise Architecture|Research|Leadership",
+      "after": [
+        "Leadership",
+        "System Design",
+        "ML",
+        "Python",
+        "Enterprise Architecture",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0312",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Scikit-learn|Statistics|Data Visualization|SQL",
+      "after": [
+        "SQL",
+        "Scikit-learn",
+        "Statistics",
+        "Data Visualization"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0318",
+      "source": "AI Job Market 2025-2026",
+      "before": "CUDA|Distributed Systems|Storage|Cloud|Communication|Cloud|Git",
+      "after": [
+        "CUDA",
+        "Distributed Systems",
+        "Storage",
+        "Cloud",
+        "Communication",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0354",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|Scikit-learn|Data Visualization|Statistics|SQL|SQL",
+      "after": [
+        "Python",
+        "Scikit-learn",
+        "Data Visualization",
+        "Statistics",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0370",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|Data Visualization|SQL|Statistics|ML Algorithms|Scikit-learn|Statistics",
+      "after": [
+        "Python",
+        "Data Visualization",
+        "SQL",
+        "Statistics",
+        "ML Algorithms",
+        "Scikit-learn"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0373",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML Algorithms|Data Visualization|Statistics|Statistics",
+      "after": [
+        "ML Algorithms",
+        "Data Visualization",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0403",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|ML|System Design|Cloud|Linux|Git",
+      "after": [
+        "Cloud",
+        "ML",
+        "System Design",
+        "Linux",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0413",
+      "source": "AI Job Market 2025-2026",
+      "before": "Kubernetes|Cloud|Monitoring|Python|CI/CD|MLflow|Cloud|Problem Solving",
+      "after": [
+        "Kubernetes",
+        "Cloud",
+        "Monitoring",
+        "Python",
+        "CI/CD",
+        "MLflow",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0453",
+      "source": "AI Job Market 2025-2026",
+      "before": "Leadership|Deep Learning|Causal Inference|Advanced Statistics|Python|Leadership|Agile|Linux",
+      "after": [
+        "Leadership",
+        "Deep Learning",
+        "Causal Inference",
+        "Advanced Statistics",
+        "Python",
+        "Agile",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0472",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|System Design|ML|Linux|Cloud",
+      "after": [
+        "Cloud",
+        "System Design",
+        "ML",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0497",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|Leadership|Cloud|Enterprise Architecture|System Design|ML|Cloud|Linux",
+      "after": [
+        "Python",
+        "Leadership",
+        "Cloud",
+        "Enterprise Architecture",
+        "System Design",
+        "ML",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0503",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML Algorithms|Scikit-learn|SQL|Statistics|Data Visualization|Statistics",
+      "after": [
+        "ML Algorithms",
+        "Scikit-learn",
+        "SQL",
+        "Statistics",
+        "Data Visualization"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0520",
+      "source": "AI Job Market 2025-2026",
+      "before": "System Design|Enterprise Architecture|Python|Leadership|ML|Leadership|Statistics|SQL",
+      "after": [
+        "System Design",
+        "Enterprise Architecture",
+        "Python",
+        "Leadership",
+        "ML",
+        "Statistics",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0527",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|ML Algorithms|SQL|Scikit-learn|Statistics|SQL|Cloud",
+      "after": [
+        "Python",
+        "ML Algorithms",
+        "SQL",
+        "Scikit-learn",
+        "Statistics",
+        "Cloud"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0528",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|Docker|MLflow|Kubernetes|Python|Problem Solving|Cloud",
+      "after": [
+        "Cloud",
+        "Docker",
+        "MLflow",
+        "Kubernetes",
+        "Python",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0548",
+      "source": "AI Job Market 2025-2026",
+      "before": "MLOps|TensorFlow|Python|PyTorch|Kubernetes|SQL|SQL|Agile",
+      "after": [
+        "MLOps",
+        "TensorFlow",
+        "Python",
+        "PyTorch",
+        "Kubernetes",
+        "SQL",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0578",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Data Visualization|Python|SQL|Statistics",
+      "after": [
+        "SQL",
+        "Data Visualization",
+        "Python",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0587",
+      "source": "AI Job Market 2025-2026",
+      "before": "CI/CD|MLflow|Cloud|Cloud|Communication",
+      "after": [
+        "CI/CD",
+        "MLflow",
+        "Cloud",
+        "Communication"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0641",
+      "source": "AI Job Market 2025-2026",
+      "before": "Causal Inference|Python|Leadership|ML|Deep Learning|Leadership|Linux|Git",
+      "after": [
+        "Causal Inference",
+        "Python",
+        "Leadership",
+        "ML",
+        "Deep Learning",
+        "Linux",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0647",
+      "source": "AI Job Market 2025-2026",
+      "before": "Docker|Kubernetes|CI/CD|Cloud|MLflow|Python|Cloud|SQL|Research",
+      "after": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Cloud",
+        "MLflow",
+        "Python",
+        "SQL",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0668",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|Business Analysis|Python|Communication|Communication|Problem Solving|Linux",
+      "after": [
+        "Data Visualization",
+        "Business Analysis",
+        "Python",
+        "Communication",
+        "Problem Solving",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0669",
+      "source": "AI Job Market 2025-2026",
+      "before": "System Design|Cloud|ML|Leadership|Enterprise Architecture|Python|SQL|Cloud",
+      "after": [
+        "System Design",
+        "Cloud",
+        "ML",
+        "Leadership",
+        "Enterprise Architecture",
+        "Python",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0677",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|Python|Scikit-learn|SQL|Statistics|ML Algorithms|Statistics",
+      "after": [
+        "Data Visualization",
+        "Python",
+        "Scikit-learn",
+        "SQL",
+        "Statistics",
+        "ML Algorithms"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0692",
+      "source": "AI Job Market 2025-2026",
+      "before": "Statistics|Data Visualization|Python|Scikit-learn|SQL|SQL",
+      "after": [
+        "Statistics",
+        "Data Visualization",
+        "Python",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0814",
+      "source": "AI Job Market 2025-2026",
+      "before": "Deep Learning|Mathematics|Publishing|Python|PyTorch|Research|Research|Problem Solving",
+      "after": [
+        "Deep Learning",
+        "Mathematics",
+        "Publishing",
+        "Python",
+        "PyTorch",
+        "Research",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0838",
+      "source": "AI Job Market 2025-2026",
+      "before": "Kubernetes|Python|TensorFlow|SQL|MLOps|Linux|SQL",
+      "after": [
+        "Kubernetes",
+        "Python",
+        "TensorFlow",
+        "SQL",
+        "MLOps",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0864",
+      "source": "AI Job Market 2025-2026",
+      "before": "ETL|Python|SQL|dbt|Communication|SQL|Cloud",
+      "after": [
+        "ETL",
+        "Python",
+        "SQL",
+        "dbt",
+        "Communication",
+        "Cloud"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0888",
+      "source": "AI Job Market 2025-2026",
+      "before": "Statistics|SQL|Data Visualization|Research|Cloud|SQL",
+      "after": [
+        "Statistics",
+        "SQL",
+        "Data Visualization",
+        "Research",
+        "Cloud"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0934",
+      "source": "AI Job Market 2025-2026",
+      "before": "Communication|Business Analysis|SQL|Python|Data Visualization|Communication|SQL",
+      "after": [
+        "Communication",
+        "Business Analysis",
+        "SQL",
+        "Python",
+        "Data Visualization"
+      ],
+      "removed_count": 2,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0947",
+      "source": "AI Job Market 2025-2026",
+      "before": "Publishing|Mathematics|Deep Learning|Research|Python|Research|Statistics",
+      "after": [
+        "Publishing",
+        "Mathematics",
+        "Deep Learning",
+        "Research",
+        "Python",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0969",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|MLflow|CI/CD|Docker|Monitoring|Kubernetes|Python|Statistics|Agile|Cloud",
+      "after": [
+        "Cloud",
+        "MLflow",
+        "CI/CD",
+        "Docker",
+        "Monitoring",
+        "Kubernetes",
+        "Python",
+        "Statistics",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0973",
+      "source": "AI Job Market 2025-2026",
+      "before": "Kubernetes|SQL|TensorFlow|Communication|SQL|Statistics",
+      "after": [
+        "Kubernetes",
+        "SQL",
+        "TensorFlow",
+        "Communication",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0975",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|ML Algorithms|Python|Statistics|Agile|Statistics",
+      "after": [
+        "Data Visualization",
+        "ML Algorithms",
+        "Python",
+        "Statistics",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB0992",
+      "source": "AI Job Market 2025-2026",
+      "before": "Leadership|Deep Learning|Causal Inference|Git|Leadership|Problem Solving",
+      "after": [
+        "Leadership",
+        "Deep Learning",
+        "Causal Inference",
+        "Git",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1029",
+      "source": "AI Job Market 2025-2026",
+      "before": "Leadership|Deep Learning|Causal Inference|ML|Python|Git|Leadership|Agile",
+      "after": [
+        "Leadership",
+        "Deep Learning",
+        "Causal Inference",
+        "ML",
+        "Python",
+        "Git",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1061",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|ML Algorithms|Statistics|SQL|Leadership|Agile|Statistics",
+      "after": [
+        "Python",
+        "ML Algorithms",
+        "Statistics",
+        "SQL",
+        "Leadership",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1062",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|dbt|ETL|SQL|SQL",
+      "after": [
+        "Python",
+        "dbt",
+        "ETL",
+        "SQL"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1068",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Python|Kubernetes|TensorFlow|MLOps|Git|SQL|Problem Solving",
+      "after": [
+        "SQL",
+        "Python",
+        "Kubernetes",
+        "TensorFlow",
+        "MLOps",
+        "Git",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1069",
+      "source": "AI Job Market 2025-2026",
+      "before": "System Design|Leadership|Cloud|Python|ML|Enterprise Architecture|Cloud|Agile",
+      "after": [
+        "System Design",
+        "Leadership",
+        "Cloud",
+        "Python",
+        "ML",
+        "Enterprise Architecture",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1072",
+      "source": "AI Job Market 2025-2026",
+      "before": "System Design|Python|Cloud|Leadership|ML|Enterprise Architecture|SQL|Agile|Cloud",
+      "after": [
+        "System Design",
+        "Python",
+        "Cloud",
+        "Leadership",
+        "ML",
+        "Enterprise Architecture",
+        "SQL",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1076",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|Communication|Business Analysis|SQL|Communication|Research",
+      "after": [
+        "Data Visualization",
+        "Communication",
+        "Business Analysis",
+        "SQL",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1130",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|Storage|CUDA|Kubernetes|Networking|Distributed Systems|Communication|Linux|Cloud",
+      "after": [
+        "Cloud",
+        "Storage",
+        "CUDA",
+        "Kubernetes",
+        "Networking",
+        "Distributed Systems",
+        "Communication",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1140",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Airflow|Spark|ETL|Feature Stores|Python|dbt|Leadership|SQL|Linux",
+      "after": [
+        "SQL",
+        "Airflow",
+        "Spark",
+        "ETL",
+        "Feature Stores",
+        "Python",
+        "dbt",
+        "Leadership",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1169",
+      "source": "AI Job Market 2025-2026",
+      "before": "SQL|Scikit-learn|Python|Statistics|Leadership|SQL|Linux",
+      "after": [
+        "SQL",
+        "Scikit-learn",
+        "Python",
+        "Statistics",
+        "Leadership",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1173",
+      "source": "AI Job Market 2025-2026",
+      "before": "Statistics|ML Algorithms|Data Visualization|Problem Solving|Agile|Statistics",
+      "after": [
+        "Statistics",
+        "ML Algorithms",
+        "Data Visualization",
+        "Problem Solving",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1189",
+      "source": "AI Job Market 2025-2026",
+      "before": "CI/CD|Cloud|MLflow|Docker|Cloud|Agile",
+      "after": [
+        "CI/CD",
+        "Cloud",
+        "MLflow",
+        "Docker",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1194",
+      "source": "AI Job Market 2025-2026",
+      "before": "Kubernetes|MLOps|PyTorch|SQL|Python|TensorFlow|SQL",
+      "after": [
+        "Kubernetes",
+        "MLOps",
+        "PyTorch",
+        "SQL",
+        "Python",
+        "TensorFlow"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1197",
+      "source": "AI Job Market 2025-2026",
+      "before": "Statistics|SQL|Scikit-learn|Python|Data Visualization|Leadership|Linux|SQL",
+      "after": [
+        "Statistics",
+        "SQL",
+        "Scikit-learn",
+        "Python",
+        "Data Visualization",
+        "Leadership",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1231",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|SQL|Scikit-learn|Statistics|ML Algorithms|Communication|SQL|Problem Solving",
+      "after": [
+        "Data Visualization",
+        "SQL",
+        "Scikit-learn",
+        "Statistics",
+        "ML Algorithms",
+        "Communication",
+        "Problem Solving"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1263",
+      "source": "AI Job Market 2025-2026",
+      "before": "Scikit-learn|SQL|Python|ML Algorithms|SQL|Leadership",
+      "after": [
+        "Scikit-learn",
+        "SQL",
+        "Python",
+        "ML Algorithms",
+        "Leadership"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1277",
+      "source": "AI Job Market 2025-2026",
+      "before": "Scikit-learn|Python|ML Algorithms|Data Visualization|Statistics|SQL|Statistics|Cloud|Git",
+      "after": [
+        "Scikit-learn",
+        "Python",
+        "ML Algorithms",
+        "Data Visualization",
+        "Statistics",
+        "SQL",
+        "Cloud",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1285",
+      "source": "AI Job Market 2025-2026",
+      "before": "Cloud|Python|System Design|Leadership|ML|Enterprise Architecture|Leadership|Linux",
+      "after": [
+        "Cloud",
+        "Python",
+        "System Design",
+        "Leadership",
+        "ML",
+        "Enterprise Architecture",
+        "Linux"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1313",
+      "source": "AI Job Market 2025-2026",
+      "before": "Communication|Data Visualization|Python|SQL|Business Analysis|Git|Statistics|Communication",
+      "after": [
+        "Communication",
+        "Data Visualization",
+        "Python",
+        "SQL",
+        "Business Analysis",
+        "Git",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1361",
+      "source": "AI Job Market 2025-2026",
+      "before": "Data Visualization|Communication|SQL|Problem Solving|Statistics|SQL",
+      "after": [
+        "Data Visualization",
+        "Communication",
+        "SQL",
+        "Problem Solving",
+        "Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1386",
+      "source": "AI Job Market 2025-2026",
+      "before": "Business Analysis|Python|SQL|Communication|Data Visualization|Research|SQL|Agile",
+      "after": [
+        "Business Analysis",
+        "Python",
+        "SQL",
+        "Communication",
+        "Data Visualization",
+        "Research",
+        "Agile"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1400",
+      "source": "AI Job Market 2025-2026",
+      "before": "Causal Inference|Leadership|Python|ML|Communication|Leadership",
+      "after": [
+        "Causal Inference",
+        "Leadership",
+        "Python",
+        "ML",
+        "Communication"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1403",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML|Python|Causal Inference|Deep Learning|Leadership|Advanced Statistics|Leadership",
+      "after": [
+        "ML",
+        "Python",
+        "Causal Inference",
+        "Deep Learning",
+        "Leadership",
+        "Advanced Statistics"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1414",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|Advanced Statistics|Causal Inference|Leadership|Deep Learning|ML|Git|Leadership",
+      "after": [
+        "Python",
+        "Advanced Statistics",
+        "Causal Inference",
+        "Leadership",
+        "Deep Learning",
+        "ML",
+        "Git"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1436",
+      "source": "AI Job Market 2025-2026",
+      "before": "Networking|Distributed Systems|Storage|Cloud|Cloud",
+      "after": [
+        "Networking",
+        "Distributed Systems",
+        "Storage",
+        "Cloud"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1459",
+      "source": "AI Job Market 2025-2026",
+      "before": "CUDA|Storage|Networking|Kubernetes|Cloud|Distributed Systems|Cloud|Leadership",
+      "after": [
+        "CUDA",
+        "Storage",
+        "Networking",
+        "Kubernetes",
+        "Cloud",
+        "Distributed Systems",
+        "Leadership"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1469",
+      "source": "AI Job Market 2025-2026",
+      "before": "Communication|Python|SQL|Business Analysis|Data Visualization|SQL",
+      "after": [
+        "Communication",
+        "Python",
+        "SQL",
+        "Business Analysis",
+        "Data Visualization"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1470",
+      "source": "AI Job Market 2025-2026",
+      "before": "Python|Causal Inference|Deep Learning|ML|Advanced Statistics|Leadership|Leadership|Problem Solving|Research",
+      "after": [
+        "Python",
+        "Causal Inference",
+        "Deep Learning",
+        "ML",
+        "Advanced Statistics",
+        "Leadership",
+        "Problem Solving",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    },
+    {
+      "posting_id": "AI Job Market 2025-2026:AIJOB1494",
+      "source": "AI Job Market 2025-2026",
+      "before": "ML|Deep Learning|Causal Inference|Python|Leadership|Leadership|Agile|Research",
+      "after": [
+        "ML",
+        "Deep Learning",
+        "Causal Inference",
+        "Python",
+        "Leadership",
+        "Agile",
+        "Research"
+      ],
+      "removed_count": 1,
+      "reason": "duplicate_skill_cleanup"
+    }
+  ],
+  "skipped_postings": [],
+  "final_validation": {
+    "remaining_missing": 0,
+    "remaining_duplicates": 0,
+    "remaining_duplicate_entries": 0,
+    "remaining_format_errors": 0,
+    "integrity_check": [
+      "ok"
+    ],
+    "foreign_key_error_count": 0
+  },
+  "database_modified": true,
+  "posting_deleted": false,
+  "gemini_api_called": false
+}

@@ -1,0 +1,68 @@
+{
+  "version": "rule_full_v1",
+  "statistics": {
+    "new_analysis": 2853,
+    "analyzed": 2853,
+    "structured_only": 1151,
+    "postings_with_skills": 2853,
+    "tasks": 11195,
+    "competencies": 8151,
+    "skills": 24630,
+    "unmatched_skills": 5914,
+    "ungrouped_skills": 12736,
+    "with_text": 1702,
+    "postings_with_tasks": 1660,
+    "postings_with_competencies": 1660,
+    "reused_text_analysis": 64
+  },
+  "job_statistics": [
+    {
+      "job_id": "JOB-01",
+      "total_postings": 565,
+      "structured_only": 194,
+      "text_available": 371,
+      "career_available": 296,
+      "over_five_years": 20
+    },
+    {
+      "job_id": "JOB-02",
+      "total_postings": 837,
+      "structured_only": 325,
+      "text_available": 512,
+      "career_available": 439,
+      "over_five_years": 14
+    },
+    {
+      "job_id": "JOB-03",
+      "total_postings": 443,
+      "structured_only": 169,
+      "text_available": 274,
+      "career_available": 240,
+      "over_five_years": 5
+    },
+    {
+      "job_id": "JOB-04",
+      "total_postings": 581,
+      "structured_only": 84,
+      "text_available": 497,
+      "career_available": 448,
+      "over_five_years": 14
+    },
+    {
+      "job_id": "JOB-05",
+      "total_postings": 965,
+      "structured_only": 379,
+      "text_available": 586,
+      "career_available": 467,
+      "over_five_years": 19
+    }
+  ],
+  "before_postings": 2853,
+  "after_postings": 2853,
+  "integrity": [
+    "ok"
+  ],
+  "foreign_key_errors": 0,
+  "gemini_api_calls": 0,
+  "review_status": "pending"
+}
