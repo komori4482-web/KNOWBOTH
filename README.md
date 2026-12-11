@@ -1,6 +1,10 @@
 
-## 시연영상
-(첨부예정)
+# 시연영상
+
+
+https://github.com/user-attachments/assets/879a8265-fba0-4926-bfe6-68e3005ac89f
+
+
 
 
 # KnowBoth · 지피지기 백전백승
